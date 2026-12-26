@@ -1,0 +1,858 @@
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cake Joints — Custom Artisanal Cakes in Ram Nagar, Nagpur</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="9a7c7e808432ba04===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'background': '#0b0909',
+        'surface-band': '#120f0e',
+        'surface-card': '#1a1514',
+        'surface-elevated': '#241d1b',
+        'border-hairline': '#282220',
+        'primary': '#E5A93C',
+        'on-primary': '#0b0909',
+        'gold-highlight': '#F4C76B',
+        'whatsapp': '#22c35e',
+        'on-whatsapp': '#061b0c',
+        'on-surface': '#FFFDF9',
+        'body-text': '#d6cdc4',
+        'muted-text': '#a69a8e',
+        'outline': '#504535',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '18px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-md': '80px',
+        'section-lg': '112px',
+        'page-margin': '40px',
+      },
+      fontFamily: {
+        'display': ['"Sora"', 'sans-serif'],
+        'headline': ['"Sora"', 'sans-serif'],
+        'title': ['"Sora"', 'sans-serif'],
+        'stat': ['"Oswald"', 'sans-serif'],
+        'kicker': ['"Oswald"', 'sans-serif'],
+        'button': ['"Oswald"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['64px', { lineHeight: '68px', letterSpacing: '-1.5px', fontWeight: '800' }],
+        'display-xl-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.75px', fontWeight: '800' }],
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-1px', fontWeight: '800' }],
+        'display-lg-mobile': ['30px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.75px', fontWeight: '800' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '-0.4px', fontWeight: '800' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'stat-num': ['44px', { lineHeight: '48px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'stat-num-mobile': ['30px', { lineHeight: '34px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'kicker-md': ['14px', { lineHeight: '18px', letterSpacing: '2px', fontWeight: '600' }],
+        'kicker-sm': ['12px', { lineHeight: '16px', letterSpacing: '1.8px', fontWeight: '600' }],
+        'button-lg': ['14px', { lineHeight: '18px', letterSpacing: '1.4px', fontWeight: '600' }],
+        'button-sm': ['12px', { lineHeight: '16px', letterSpacing: '1.2px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <style>
+    .hero-scrim {
+      background:
+        linear-gradient(90deg, rgba(11, 9, 9, 0.94) 0%, rgba(11, 9, 9, 0.78) 46%, rgba(11, 9, 9, 0.25) 100%),
+        linear-gradient(180deg, rgba(11, 9, 9, 0.45) 0%, rgba(11, 9, 9, 0.1) 45%, rgba(11, 9, 9, 0.92) 100%);
+    }
+    .hero-gold-glow {
+      background: radial-gradient(circle at 88% 14%, rgba(229, 169, 60, 0.18) 0%, rgba(229, 169, 60, 0.04) 36%, transparent 65%);
+    }
+    .cta-gold-glow {
+      background:
+        linear-gradient(90deg, rgba(11, 9, 9, 0.92) 0%, rgba(11, 9, 9, 0.75) 55%, rgba(11, 9, 9, 0.45) 100%),
+        radial-gradient(circle at 85% 25%, rgba(229, 169, 60, 0.24) 0%, transparent 60%);
+    }
+    .hairline-border {
+      border-color: rgba(255, 248, 240, 0.09);
+    }
+    @keyframes kenburns {
+      0% { transform: scale(1) translate3d(0, 0, 0); }
+      50% { transform: scale(1.06) translate3d(-1%, -1%, 0); }
+      100% { transform: scale(1) translate3d(0, 0, 0); }
+    }
+    .video-motion {
+      animation: kenburns 18s ease-in-out infinite;
+    }
+    .video-motion.paused {
+      animation-play-state: paused;
+    }
+    @keyframes fabPulse {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(34, 195, 94, 0.45); }
+      50% { box-shadow: 0 0 0 14px rgba(34, 195, 94, 0); }
+    }
+    .whatsapp-fab {
+      animation: fabPulse 2.4s infinite;
+    }
+  </style>
+</head>
+<body class="bg-background text-body-text font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-screen flex flex-col pb-24">
+
+    <!-- 1. STICKY FROSTED HEADER -->
+    <header class="sticky top-0 z-40 w-full bg-background/80 backdrop-blur-md border-b hairline-border">
+      <div class="max-w-[1360px] mx-auto px-10 h-20 flex items-center justify-between gap-8">
+        <!-- Brand Wordmark -->
+        <a href="../desktop-homepage/DesktopHomepage.html" class="flex items-center gap-3 shrink-0 group">
+          <span class="inline-flex h-9 w-9 items-center justify-center rounded-full border border-primary/40 bg-surface-card text-primary">
+            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8"></path>
+              <path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1"></path>
+              <path d="M2 21h20"></path>
+              <path d="M7 8v3"></path>
+              <path d="M12 8v3"></path>
+              <path d="M17 8v3"></path>
+              <path d="M7 4h.01"></path>
+              <path d="M12 4h.01"></path>
+              <path d="M17 4h.01"></path>
+            </svg>
+          </span>
+          <span class="font-display text-title-lg tracking-tight text-on-surface uppercase" data-design-text-token="title-lg">CAKE JOINTS</span>
+        </a>
+
+        <!-- Centered Nav -->
+        <nav aria-label="Primary" class="hidden lg:flex items-center gap-7">
+          <a href="../desktop-homepage/DesktopHomepage.html" class="py-1 font-label text-label-md text-on-surface border-b-2 border-primary" data-design-text-token="label-md">Home</a>
+          <a href="#our-story" class="py-1 font-label text-label-md text-body-text hover:text-on-surface transition-colors duration-state-change" data-design-text-token="label-md">Our Story</a>
+          <a href="#cakes" class="py-1 font-label text-label-md text-body-text hover:text-on-surface transition-colors duration-state-change" data-design-text-token="label-md">Cakes</a>
+          <a href="#gallery" class="py-1 font-label text-label-md text-body-text hover:text-on-surface transition-colors duration-state-change" data-design-text-token="label-md">Gallery</a>
+          <a href="#reviews" class="py-1 font-label text-label-md text-body-text hover:text-on-surface transition-colors duration-state-change" data-design-text-token="label-md">Reviews</a>
+          <a href="#faq" class="py-1 font-label text-label-md text-body-text hover:text-on-surface transition-colors duration-state-change" data-design-text-token="label-md">FAQ</a>
+          <a href="../desktop-inquiry/DesktopInquiry.html" class="py-1 font-label text-label-md text-body-text hover:text-on-surface transition-colors duration-state-change" data-design-text-token="label-md">Inquiry</a>
+        </nav>
+
+        <!-- Right Actions -->
+        <div class="flex items-center gap-3 shrink-0">
+          <a href="../desktop-inquiry/DesktopInquiry.html" class="inline-flex items-center gap-2 px-3 py-2 font-label text-label-md text-on-surface hover:text-primary transition-colors duration-state-change" title="Demo Call Placeholder">
+            <svg class="h-4 w-4 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path>
+            </svg>
+            <span data-design-text-token="label-md">Call Now</span>
+          </a>
+
+          <a href="../desktop-inquiry/DesktopInquiry.html" aria-label="WhatsApp Inquiry" class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-whatsapp text-on-whatsapp transition-opacity duration-state-change hover:opacity-90">
+            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+            </svg>
+          </a>
+
+          <a href="../desktop-inquiry/DesktopInquiry.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center rounded-full bg-primary text-on-primary px-5 py-2.5 font-button text-button-sm uppercase transition-colors duration-state-change hover:bg-gold-highlight">
+            <span data-design-text-token="button-sm">INQUIRE NOW</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- 2. FULL-BLEED VIDEO HERO (100vh) -->
+      <section class="relative min-h-screen flex items-center overflow-hidden bg-background">
+        <!-- Simulated Autoplay Video Frame -->
+        <div class="absolute inset-0 overflow-hidden">
+          <img id="hero-video-frame" src="https://lh3.googleusercontent.com/aida/ALJJyrDK9IsllEGTpEEea2dBl8FkDRN0KyNJMVcoZ6QXQuxGlOKeRjJXDhDags5rW6eFIxcd9jdRf4AoLMunrasLUfIRRStMqmOKFJOUOdo7k4sichk36wf126m4Vnjhw1OZH8Z5sYg1jIM29dr44bETlK1Rhe1qvo0vE1_f9jbKpMJHkuGOw8L7VY6n0wfCBy2cAoDTeVH2pXZVsaNO-UX3x2rO5tQBTd2xvAEx8QVAFzoXf_-wbDG-zf_eM6XdMA" alt="Slow-motion dark Belgian chocolate ganache pouring over a luxury cake" class="video-motion w-full h-full object-cover object-center" data-stitch-original-src="a40f059936662a80===../../images/hero_ganache_pour.jpg">
+          <div class="absolute inset-0 hero-scrim"></div>
+          <div class="absolute inset-0 hero-gold-glow pointer-events-none"></div>
+        </div>
+
+        <!-- Hero Content -->
+        <div class="relative z-10 w-full max-w-[1360px] mx-auto px-10 py-24">
+          <div class="max-w-2xl flex flex-col items-start gap-7">
+            <span class="font-kicker text-kicker-md uppercase text-primary" data-design-text-token="kicker-md">— RAM NAGAR · NAGPUR</span>
+
+            <h1 class="font-display text-display-xl text-on-surface uppercase tracking-tight text-balance" data-design-text-token="display-xl">
+              CRAFTED<br>
+              <span class="text-gold-highlight">FRESH.</span><br>
+              BAKED DAILY.
+            </h1>
+
+            <p class="font-body text-body-lg text-body-text max-w-lg text-pretty" data-design-text-token="body-lg">
+              Bespoke celebration cakes, slow-poured Belgian chocolate truffles, and 100% eggless artisanal bakes—handcrafted to order in the heart of Ram Nagar.
+            </p>
+
+            <!-- 3 Action Pills -->
+            <div class="flex flex-wrap items-center gap-3 pt-1">
+              <a href="../desktop-inquiry/DesktopInquiry.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center rounded-full bg-primary text-on-primary px-7 py-3.5 font-button text-button-lg uppercase transition-colors duration-state-change hover:bg-gold-highlight">
+                <span data-design-text-token="button-lg">SEND INQUIRY →</span>
+              </a>
+
+              <a href="../desktop-inquiry/DesktopInquiry.html" data-component-id="button-whatsapp" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 rounded-full bg-whatsapp text-on-whatsapp px-7 py-3.5 font-button text-button-lg uppercase transition-opacity duration-state-change hover:opacity-90">
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                </svg>
+                <span data-design-text-token="button-lg">WHATSAPP INQUIRY</span>
+              </a>
+
+              <a href="../desktop-inquiry/DesktopInquiry.html" data-component-id="button-ghost" data-component-type="button" data-component-variant="tertiary" class="inline-flex items-center justify-center gap-2 rounded-full border border-on-surface/25 bg-surface-card/60 backdrop-blur-md text-on-surface px-7 py-3.5 font-button text-button-lg uppercase transition-colors duration-state-change hover:border-primary hover:text-primary">
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+                <span data-design-text-token="button-lg">CALL NOW</span>
+              </a>
+            </div>
+
+            <!-- Inline Stats -->
+            <div class="flex flex-wrap items-center gap-6 pt-4 border-t hairline-border text-body-sm">
+              <div class="flex items-center gap-2">
+                <span class="font-stat text-title-lg text-on-surface tabular-nums" data-design-text-token="title-lg">1,957+</span>
+                <span class="text-muted-text" data-design-text-token="body-sm">Reviews</span>
+              </div>
+              <span class="h-4 w-px bg-border-hairline" aria-hidden="true"></span>
+              <div class="flex items-center gap-1.5">
+                <span class="font-stat text-title-lg text-gold-highlight tabular-nums" data-design-text-token="title-lg">4.8★</span>
+                <span class="text-muted-text" data-design-text-token="body-sm">Rating</span>
+              </div>
+              <span class="h-4 w-px bg-border-hairline" aria-hidden="true"></span>
+              <div class="flex items-center gap-2">
+                <span class="font-stat text-title-lg text-on-surface tabular-nums" data-design-text-token="title-lg">100%</span>
+                <span class="text-muted-text" data-design-text-token="body-sm">Fresh</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Centered Scroll Cue -->
+        <a href="#our-story" class="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 flex flex-col items-center gap-2 text-muted-text hover:text-primary transition-colors duration-state-change">
+          <span class="font-kicker text-kicker-sm uppercase tracking-widest" data-design-text-token="kicker-sm">SCROLL</span>
+          <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 5v14"></path>
+            <path d="m19 12-7 7-7-7"></path>
+          </svg>
+        </a>
+
+        <!-- Circular Frosted Pause/Video Toggle -->
+        <button id="hero-video-toggle" type="button" aria-label="Pause background video" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="absolute bottom-8 right-10 z-10 inline-flex h-12 w-12 items-center justify-center rounded-full border hairline-border bg-surface-card/75 backdrop-blur-md text-on-surface hover:border-primary hover:text-primary transition-colors duration-state-change">
+          <svg id="icon-pause" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="6" y="4" width="4" height="16" rx="1"></rect>
+            <rect x="14" y="4" width="4" height="16" rx="1"></rect>
+          </svg>
+          <svg id="icon-play" class="h-4 w-4 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="6 4 20 12 6 20 6 4"></polygon>
+          </svg>
+        </button>
+      </section>
+
+      <!-- 3. THIN MARQUEE STRIP -->
+      <div class="bg-surface-band border-y hairline-border py-4 overflow-hidden">
+        <div class="max-w-[1360px] mx-auto px-10 flex items-center justify-center gap-6 whitespace-nowrap">
+          <span class="font-kicker text-kicker-md uppercase text-primary" data-design-text-token="kicker-md">CUSTOM CAKES</span>
+          <span class="text-primary/60" aria-hidden="true">✦</span>
+          <span class="font-kicker text-kicker-md uppercase text-on-surface" data-design-text-token="kicker-md">CHOCOLATE TRUFFLE</span>
+          <span class="text-primary/60" aria-hidden="true">✦</span>
+          <span class="font-kicker text-kicker-md uppercase text-on-surface" data-design-text-token="kicker-md">EGGLESS FRESH</span>
+          <span class="text-primary/60" aria-hidden="true">✦</span>
+          <span class="font-kicker text-kicker-md uppercase text-on-surface" data-design-text-token="kicker-md">WEDDING TIERS</span>
+          <span class="text-primary/60" aria-hidden="true">✦</span>
+          <span class="font-kicker text-kicker-md uppercase text-on-surface" data-design-text-token="kicker-md">PHOTO CAKES</span>
+          <span class="text-primary/60" aria-hidden="true">✦</span>
+          <span class="font-kicker text-kicker-md uppercase text-on-surface" data-design-text-token="kicker-md">CUPCAKES</span>
+          <span class="text-primary/60" aria-hidden="true">✦</span>
+          <span class="font-kicker text-kicker-md uppercase text-primary" data-design-text-token="kicker-md">SAME-DAY PICKUP</span>
+        </div>
+      </div>
+
+      <!-- 4. OUR STORY SPLIT (2 COLS) -->
+      <section id="our-story" class="py-section-lg bg-background">
+        <div class="max-w-[1240px] mx-auto px-10 grid grid-cols-1 lg:grid-cols-12 gap-14 items-center">
+          <!-- Left Photo + Overlapping Gold Badge -->
+          <div class="lg:col-span-6 relative">
+            <div class="rounded-lg overflow-hidden border hairline-border bg-surface-card">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBmg45tJihS57dUGTqpLNV2jxonpO7GSC39Bkdgk1HjZxsemZjmndPNl_GRH6dISAwwcjKkeRob9L6XGyNTgUYgRLIxoea1kfrF86l009ctXoWcJB-TQAhk0lwPtJ5SyKEfdSk0sF7oz2CCYhlZ0bJQWXQqJLAxfmXKrUfjPn8JDwit1fYiImjK4d3fNsb049KlvOcvZKgdfh02Hb2lZGSenXKLTuAH4GxqtxSCJCLz4e_6h35V64KNBGVf" alt="Pastry chef piping caramel buttercream rosettes on a custom cake" class="w-full h-[460px] object-cover" data-stitch-original-src="3853026e180d0e68===../../images/story_decorating.jpg">
+            </div>
+            <div class="absolute -bottom-5 -left-4 rounded-full bg-primary text-on-primary px-6 py-3 shadow-xl flex items-center gap-2">
+              <span class="font-button text-button-lg uppercase" data-design-text-token="button-lg">4.8★ RATED</span>
+            </div>
+          </div>
+
+          <!-- Right Copy + 3 Checkmarks + CTA -->
+          <div class="lg:col-span-6 flex flex-col items-start gap-6">
+            <span class="font-kicker text-kicker-md uppercase text-primary" data-design-text-token="kicker-md">— OUR STORY</span>
+            <h2 class="font-headline text-display-lg text-on-surface text-balance" data-design-text-token="display-lg">
+              Nagpur’s studio for bespoke celebration cakes.
+            </h2>
+            <p class="font-body text-body-lg text-body-text text-pretty" data-design-text-token="body-lg">
+              From intimate midnight birthdays to multi-tier wedding centerpieces, every Cake Joints creation starts with slow-whisked sponge, pure Belgian couverture chocolate, and zero frozen shortcuts.
+            </p>
+
+            <ul class="flex flex-col gap-3.5 pt-1">
+              <li class="flex items-center gap-3">
+                <span class="inline-flex h-6 w-6 items-center justify-center rounded-full border border-primary/40 text-primary shrink-0">
+                  <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </span>
+                <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">100% eggless sponges available across every signature flavour</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="inline-flex h-6 w-6 items-center justify-center rounded-full border border-primary/40 text-primary shrink-0">
+                  <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </span>
+                <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Custom colour palettes, edible gold leaf, and photo-print finishes</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="inline-flex h-6 w-6 items-center justify-center rounded-full border border-primary/40 text-primary shrink-0">
+                  <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </span>
+                <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Same-day pickup &amp; careful doorstep delivery across Nagpur</span>
+              </li>
+            </ul>
+
+            <div class="pt-2">
+              <a href="../desktop-inquiry/DesktopInquiry.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center rounded-full bg-primary text-on-primary px-7 py-3.5 font-button text-button-lg uppercase transition-colors duration-state-change hover:bg-gold-highlight">
+                <span data-design-text-token="button-lg">INQUIRE NOW →</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. 4-COLUMN HAIRLINE STATS BAR -->
+      <section class="bg-surface-band border-y hairline-border">
+        <div class="max-w-[1240px] mx-auto px-10 grid grid-cols-2 lg:grid-cols-4 divide-y lg:divide-y-0 lg:divide-x divide-border-hairline">
+          <div class="py-10 px-6 flex flex-col gap-1">
+            <span class="font-stat text-stat-num text-on-surface tabular-nums" data-design-text-token="stat-num">1,957+</span>
+            <span class="font-kicker text-kicker-sm uppercase text-muted-text" data-design-text-token="kicker-sm">VERIFIED GOOGLE REVIEWS</span>
+          </div>
+          <div class="py-10 px-6 flex flex-col gap-1">
+            <span class="font-stat text-stat-num text-gold-highlight tabular-nums" data-design-text-token="stat-num">4.8★</span>
+            <span class="font-kicker text-kicker-sm uppercase text-muted-text" data-design-text-token="kicker-sm">NAGPUR CUSTOMER RATING</span>
+          </div>
+          <div class="py-10 px-6 flex flex-col gap-1">
+            <span class="font-stat text-stat-num text-on-surface tabular-nums" data-design-text-token="stat-num">365</span>
+            <span class="font-kicker text-kicker-sm uppercase text-muted-text" data-design-text-token="kicker-sm">DAYS BAKED FRESH</span>
+          </div>
+          <div class="py-10 px-6 flex flex-col gap-1">
+            <span class="font-stat text-stat-num text-on-surface tabular-nums" data-design-text-token="stat-num">100%</span>
+            <span class="font-kicker text-kicker-sm uppercase text-muted-text" data-design-text-token="kicker-sm">EGGLESS OPTIONS</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. CAKES SHOWCASE -->
+      <section id="cakes" class="py-section-lg bg-background">
+        <div class="max-w-[1240px] mx-auto px-10 flex flex-col gap-12">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+            <div class="flex flex-col gap-3">
+              <span class="font-kicker text-kicker-md uppercase text-primary" data-design-text-token="kicker-md">— SIGNATURE COLLECTIONS</span>
+              <h2 class="font-headline text-display-lg text-on-surface" data-design-text-token="display-lg">Cakes Crafted to Celebrate.</h2>
+            </div>
+            <p class="font-body text-body-md text-muted-text max-w-md" data-design-text-token="body-md">
+              Choose a signature style or send us your inspiration photo for a bespoke build.
+            </p>
+          </div>
+
+          <!-- 3 Tall Photo-Overlay Cards -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <!-- Card 01 -->
+            <a href="../desktop-inquiry/DesktopInquiry.html" class="group relative rounded-lg overflow-hidden border hairline-border bg-surface-card min-h-[440px] flex flex-col justify-end p-7">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDMrLBmuMC4gNMpsPrWwSwHQ2dGOLLB-KI59iFRkd5Iv3EKU5POsvlCL7_22drNNwxaHE3tdq95aCKUKIbj2kJaBRjpjXbO6Nl_yGXhIzmsl78WlOrh8pjuX9FgMcenqSwtmFzk2R9-ieNBzQCtXODKAbBn3eT4IjXFCdzPFesnMpUWO6ftqH7UJmn6-_JjWnuzNOLUjJHkeZNuxQJfAKcBq_gyJHok4b9vDpsx68QxsMMUgU7YC4mIPC2APgVh" alt="Custom sculpted celebration cake with caramel drip and gold leaf" class="absolute inset-0 w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105" data-stitch-original-src="50c95e94cfd0db7e===../../images/showcase_custom_cake.jpg">
+              <div class="absolute inset-0 bg-gradient-to-t from-background via-background/60 to-transparent"></div>
+              <div class="relative z-10 flex flex-col gap-2">
+                <span class="font-kicker text-kicker-sm uppercase text-primary" data-design-text-token="kicker-sm">01</span>
+                <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Custom Theme Cakes</h3>
+                <p class="font-body text-body-sm text-body-text" data-design-text-token="body-sm">Sculpted tiers, hand-piped florals, and bespoke birthday centrepieces.</p>
+                <span class="pt-2 font-button text-button-sm uppercase text-gold-highlight group-hover:underline" data-design-text-token="button-sm">INQUIRE THIS STYLE →</span>
+              </div>
+            </a>
+
+            <!-- Card 02 -->
+            <a href="../desktop-inquiry/DesktopInquiry.html" class="group relative rounded-lg overflow-hidden border hairline-border bg-surface-card min-h-[440px] flex flex-col justify-end p-7">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBnCHt6UkvDlB_ne7mf2-Qyn0GUWip8u-f7WABNBWZuNPko5HiW6b-L7Y3_FfbxoH1ANvdgs5UW7MY7QyrAdckgU1NeE2mIFiM5nN28bY08ZBSSFS6DpAtaNdUgyQRohCQamaCcqAYfJWU8gDFB57j6ULd1QWf4gm3QDj8jTR5hq8vfen16VB4tvVid2togM3oZllmVxAskhnNT1wAI-YOmx1Ee3Mp3s2vucOKGbW-jVhxq9lPfv4o78MpCPzuN0sQ" alt="Belgian dark chocolate truffle cake with mirror ganache glaze" class="absolute inset-0 w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105" data-stitch-original-src="a6ed2505fc64399f===../../images/showcase_truffle_cake.jpg">
+              <div class="absolute inset-0 bg-gradient-to-t from-background via-background/60 to-transparent"></div>
+              <div class="relative z-10 flex flex-col gap-2">
+                <span class="font-kicker text-kicker-sm uppercase text-primary" data-design-text-token="kicker-sm">02</span>
+                <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Belgian Truffle Series</h3>
+                <p class="font-body text-body-sm text-body-text" data-design-text-token="body-sm">Rich dark cocoa sponge layered with glossy slow-poured ganache.</p>
+                <span class="pt-2 font-button text-button-sm uppercase text-gold-highlight group-hover:underline" data-design-text-token="button-sm">INQUIRE THIS STYLE →</span>
+              </div>
+            </a>
+
+            <!-- Card 03 -->
+            <a href="../desktop-inquiry/DesktopInquiry.html" class="group relative rounded-lg overflow-hidden border hairline-border bg-surface-card min-h-[440px] flex flex-col justify-end p-7">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCnY7T1PQhLeAdQ8muozwfqxv-pNekAVddoKtTbZ3g9z1nbbg3sd1SBgv6BGIH-3mC6tGlG-MWnO8kOcNPyXyfvchICZlvRiTezQNV2Qib0QEQICpL1ddgNX74hFg_w2QzJFtmep7h1SCD-ZPkmqETwnniBdLyDLi-a1JvwhbCarE3Xqf1vOoi2rTSFwnCxaBa1oshCRSVgXdAwV207xKjoGcc_BO9GP70-xskvGwNPkzJKDj7_b0hXK3GBetXCzaI" alt="Three-tier ivory and gold-flecked wedding cake" class="absolute inset-0 w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105" data-stitch-original-src="284dec4219606108===../../images/showcase_wedding_cake.jpg">
+              <div class="absolute inset-0 bg-gradient-to-t from-background via-background/60 to-transparent"></div>
+              <div class="relative z-10 flex flex-col gap-2">
+                <span class="font-kicker text-kicker-sm uppercase text-primary" data-design-text-token="kicker-sm">03</span>
+                <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Wedding &amp; Milestone Tiers</h3>
+                <p class="font-body text-body-sm text-body-text" data-design-text-token="body-sm">Architectural multi-tier cakes crafted for receptions and anniversaries.</p>
+                <span class="pt-2 font-button text-button-sm uppercase text-gold-highlight group-hover:underline" data-design-text-token="button-sm">INQUIRE THIS STYLE →</span>
+              </div>
+            </a>
+          </div>
+
+          <!-- 4 Compact Dark Surface Icon Tiles -->
+          <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+            <div class="rounded-md bg-surface-card border hairline-border p-5 flex items-center gap-4">
+              <span class="inline-flex h-10 w-10 items-center justify-center rounded-full border hairline-border text-primary shrink-0">
+                <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+              </span>
+              <div class="flex flex-col">
+                <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Photo Cakes</span>
+                <span class="font-body text-body-sm text-muted-text" data-design-text-token="body-sm">Edible HD prints</span>
+              </div>
+            </div>
+
+            <div class="rounded-md bg-surface-card border hairline-border p-5 flex items-center gap-4">
+              <span class="inline-flex h-10 w-10 items-center justify-center rounded-full border hairline-border text-primary shrink-0">
+                <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a4 4 0 0 0-4 4c0 1.5.8 2.8 2 3.4V11h4V9.4c1.2-.6 2-1.9 2-3.4a4 4 0 0 0-4-4z"></path><path d="M5 11h14l-1.5 9h-11z"></path></svg>
+              </span>
+              <div class="flex flex-col">
+                <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Cupcake Boxes</span>
+                <span class="font-body text-body-sm text-muted-text" data-design-text-token="body-sm">Sets of 6, 12 &amp; 24</span>
+              </div>
+            </div>
+
+            <div class="rounded-md bg-surface-card border hairline-border p-5 flex items-center gap-4">
+              <span class="inline-flex h-10 w-10 items-center justify-center rounded-full border hairline-border text-primary shrink-0">
+                <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+              </span>
+              <div class="flex flex-col">
+                <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Same-Day Pickup</span>
+                <span class="font-body text-body-sm text-muted-text" data-design-text-token="body-sm">Ready in 3–4 hours</span>
+              </div>
+            </div>
+
+            <div class="rounded-md bg-surface-card border hairline-border p-5 flex items-center gap-4">
+              <span class="inline-flex h-10 w-10 items-center justify-center rounded-full border hairline-border text-primary shrink-0">
+                <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+              </span>
+              <div class="flex flex-col">
+                <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">100% Eggless</span>
+                <span class="font-body text-body-sm text-muted-text" data-design-text-token="body-sm">Pure veg kitchen</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. VISIT & ORDER SPLIT CARD -->
+      <section class="py-section-md bg-surface-band border-y hairline-border">
+        <div class="max-w-[1240px] mx-auto px-10">
+          <div class="rounded-lg bg-surface-card border hairline-border overflow-hidden grid grid-cols-1 lg:grid-cols-12">
+            <!-- Left Photo + Frosted Badge -->
+            <div class="lg:col-span-5 relative min-h-[380px]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD1uWM0vJm6YH25SrwXmlkFuehM6VMwgbZIIQEj50a1zYsQ9f7vq8uyg8gWsb-6IDDRX--JZKo8T1MlLyAQd_IWM8Ap0_Q9MHUb23XR0mdaOZlr-KXPsAZqTvSE9h8YBym3rHx77tuUoBAR-N7gtfEzTmwqKGmiJHIhlTJNfY1YDdmscx20-Giripee9avsJVnWJWOz-gWuyCMN2NBialid8AVYfFpJRwJqT2auX2ki4jOWqfo9IYkeVTtNVPI7fA" alt="Cake Joints boutique display counter in Ram Nagar, Nagpur" class="w-full h-full object-cover" data-stitch-original-src="8845e9c09ffb1439===../../images/visit_bakery_display.jpg">
+              <div class="absolute top-5 left-5 rounded-full bg-background/80 backdrop-blur-md border hairline-border px-4 py-2">
+                <span class="font-kicker text-kicker-sm uppercase text-on-surface" data-design-text-token="kicker-sm">RAVINAGAR SQUARE</span>
+              </div>
+            </div>
+
+            <!-- Right Details -->
+            <div class="lg:col-span-7 p-10 flex flex-col justify-between gap-6">
+              <div class="flex flex-col gap-4">
+                <span class="font-kicker text-kicker-md uppercase text-primary" data-design-text-token="kicker-md">— VISIT &amp; ORDER</span>
+                <h2 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">Ram Nagar, Ravinagar Square, Nagpur</h2>
+                <p class="font-body text-body-md text-body-text text-balance" data-design-text-token="body-md">
+                  Drop by our Ram Nagar studio to taste daily truffle slices, browse custom cake albums, or pick up your pre-booked celebration order. Open daily 10:00 AM – 10:00 PM.
+                </p>
+
+                <!-- 6 Pill Tags -->
+                <div class="flex flex-wrap gap-2 pt-1">
+                  <span class="rounded-full border hairline-border bg-surface-band px-3.5 py-1.5 font-label text-label-sm text-body-text" data-design-text-token="label-sm">Custom Tiers</span>
+                  <span class="rounded-full border hairline-border bg-surface-band px-3.5 py-1.5 font-label text-label-sm text-body-text" data-design-text-token="label-sm">100% Eggless</span>
+                  <span class="rounded-full border hairline-border bg-surface-band px-3.5 py-1.5 font-label text-label-sm text-body-text" data-design-text-token="label-sm">Same-Day Pickup</span>
+                  <span class="rounded-full border hairline-border bg-surface-band px-3.5 py-1.5 font-label text-label-sm text-body-text" data-design-text-token="label-sm">Belgian Truffle</span>
+                  <span class="rounded-full border hairline-border bg-surface-band px-3.5 py-1.5 font-label text-label-sm text-body-text" data-design-text-token="label-sm">Photo Cakes</span>
+                  <span class="rounded-full border hairline-border bg-surface-band px-3.5 py-1.5 font-label text-label-sm text-body-text" data-design-text-token="label-sm">Midnight Delivery</span>
+                </div>
+              </div>
+
+              <!-- Action Pills -->
+              <div class="flex flex-wrap items-center gap-3 pt-2">
+                <a href="../desktop-inquiry/DesktopInquiry.html" class="inline-flex items-center justify-center rounded-full bg-primary text-on-primary px-6 py-3 font-button text-button-sm uppercase transition-colors duration-state-change hover:bg-gold-highlight">
+                  <span data-design-text-token="button-sm">CALL NOW</span>
+                </a>
+                <a href="../desktop-inquiry/DesktopInquiry.html" class="inline-flex items-center justify-center rounded-full bg-whatsapp text-on-whatsapp px-6 py-3 font-button text-button-sm uppercase transition-opacity duration-state-change hover:opacity-90">
+                  <span data-design-text-token="button-sm">WHATSAPP INQUIRY</span>
+                </a>
+                <a href="#gallery" class="inline-flex items-center justify-center rounded-full border hairline-border bg-transparent text-on-surface px-6 py-3 font-button text-button-sm uppercase transition-colors duration-state-change hover:border-primary hover:text-primary">
+                  <span data-design-text-token="button-sm">INSTAGRAM</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. WHY CAKE JOINTS SPLIT (REVERSED) -->
+      <section class="py-section-lg bg-background">
+        <div class="max-w-[1240px] mx-auto px-10 grid grid-cols-1 lg:grid-cols-12 gap-14 items-center">
+          <!-- Left Copy -->
+          <div class="lg:col-span-6 flex flex-col items-start gap-6">
+            <span class="font-kicker text-kicker-md uppercase text-primary" data-design-text-token="kicker-md">— WHY CAKE JOINTS</span>
+            <h2 class="font-headline text-display-lg text-on-surface text-balance" data-design-text-token="display-lg">
+              Real couverture, zero premixes.
+            </h2>
+            <p class="font-body text-body-lg text-body-text text-pretty" data-design-text-token="body-lg">
+              Most bakeries rely on commercial stabilizers and day-old sponges. We temper real Belgian dark chocolate, whip fresh dairy cream, and bake your sponge the morning of your celebration.
+            </p>
+            <div class="grid grid-cols-2 gap-4 w-full pt-2">
+              <div class="rounded-md bg-surface-card border hairline-border p-5 flex flex-col gap-1">
+                <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Pure Dairy Cream</span>
+                <span class="font-body text-body-sm text-muted-text" data-design-text-token="body-sm">Light, clean finish without artificial aftertaste.</span>
+              </div>
+              <div class="rounded-md bg-surface-card border hairline-border p-5 flex flex-col gap-1">
+                <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Custom Precision</span>
+                <span class="font-body text-body-sm text-muted-text" data-design-text-token="body-sm">Share a reference photo and we match every detail.</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Photo + Overlapping Gold Badge -->
+          <div class="lg:col-span-6 relative">
+            <div class="rounded-lg overflow-hidden border hairline-border bg-surface-card">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDu44YIcmVNs1-HzlXlcoUj-Et4uyH9oUy_MWIqt1z3BsNOL5glgfp8uF3Ko3LVBQSIqwg_Ftbfrk0th-AW4DUZs4N3BRy67VhXmWuFlc7P-2LhEgtbEABQDdNdafcvfThuRTd7M-x3U8teNxdWDSrW62KCvCo9arafBSXFNFG1A3Gv9G34_bMBeempkYGi_dlPZaV-QqVAmIkVxCOg2ieI7ByttxCAKgxXXKQzKOBl72A8RL2CX7UDYwd0h6EPFQ" alt="Belgian dark chocolate slabs, vanilla pods, and fresh berries" class="w-full h-[440px] object-cover" data-stitch-original-src="cdfe4a307c28d295===../../images/why_fresh_ingredients.jpg">
+            </div>
+            <div class="absolute -bottom-5 -right-4 rounded-full bg-primary text-on-primary px-6 py-3 shadow-xl">
+              <span class="font-button text-button-lg uppercase" data-design-text-token="button-lg">FRESH DAILY</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. 3x2 ROUNDED CAKE GALLERY GRID -->
+      <section id="gallery" class="py-section-lg bg-surface-band border-y hairline-border">
+        <div class="max-w-[1240px] mx-auto px-10 flex flex-col gap-10">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+            <div class="flex flex-col gap-2">
+              <span class="font-kicker text-kicker-md uppercase text-primary" data-design-text-token="kicker-md">— RECENT CREATIONS</span>
+              <h2 class="font-headline text-display-lg text-on-surface" data-design-text-token="display-lg">From Our Ram Nagar Kitchen.</h2>
+            </div>
+            <a href="../desktop-inquiry/DesktopInquiry.html" class="font-button text-button-sm uppercase text-primary hover:underline" data-design-text-token="button-sm">REQUEST CUSTOM DESIGN →</a>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="rounded-lg overflow-hidden border hairline-border bg-surface-card aspect-[4/3]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrArniQ-1roSsoaX-i7ayVzu_JIXDRXdDOZ4e4ZpqNJci4w3pwv3upjDNlUEUZyy3JT2ADD1lddsIs2XcXeKP0xzCPQncW8yhBR4QmK-QTdr8ZNSHiF7PluRmTp56ojbj7yMHt0jn-_tD87FBXddyljGmZt5iw6efPJ7H52sdTKBgoTXMNbEq9tUOJqaPUT_iIh5C7RtdBSMdMatP3q_KxhUsiyEvW9t-gGU5-YmXYaJCm1h23Cw481ci75hmqI" alt="Custom celebration chocolate ganache cake" class="w-full h-full object-cover" data-stitch-original-src="d9f1e0cc22255a42===../../images/gallery_photo_cake.jpg">
+            </div>
+            <div class="rounded-lg overflow-hidden border hairline-border bg-surface-card aspect-[4/3]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAGpyHmQuWFQkrh6VBRUfKT0z4juW9HpNIjiPbJ_4jFVyYKWpfkVeAa1j-CABYsnBa5pzJ8fuplY32ci22P1cZHKnZDq0u3SCfzzTDJfezaCMqF0G0H3MoezHEj9ZLC4zY4s9RhLpyz9EIuf5GNVOfEyGQYN6PUPcdOnvI6jiOY7n0xaK7IlP9ryUE7JWYoRsoQNPEq6NJoluuCPpRi7mjTtfxkQ17HC8HqKj8qhYRvzULKU_OtM9hCxYDb" alt="Gourmet chocolate and caramel cupcakes" class="w-full h-full object-cover" data-stitch-original-src="8c2b405aba91146c===../../images/gallery_cupcakes.jpg">
+            </div>
+            <div class="rounded-lg overflow-hidden border hairline-border bg-surface-card aspect-[4/3]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA0lQd-7Vvhb0xhz9uUUTKh1Zz9rz_S7A1f-_nP_gfvzJpt436F9aq71KQX5rK8HUqpjvg6-96Y9xWMHX5HQR1KCQPLMb0DgL0X0axd5OSrCdfT-dkyo762L2p0rK5OXYleB60XsNX1ZGQZtdvEQSXKCJDoMTHRnxO1IjrktLZ6n-PPoRD4UvsH1z2IN-iuWb3B5rAGlhiLs8brU5sZGjishJgG_5V_cTG22tGUhLGE972NkTzkPWyQPXYh5cU" alt="Dark chocolate berry drip cake" class="w-full h-full object-cover" data-stitch-original-src="86a7c12e003e2545===../../images/gallery_berry_cake.jpg">
+            </div>
+            <div class="rounded-lg overflow-hidden border hairline-border bg-surface-card aspect-[4/3]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAMLHUSbHGofYIqu2bdHvEdDdFjzN8U8j5-SR3dTMr9--e2-OEPZYa1zuYN3m1CKGKMUfSOhAd1aSvVQQigQ6uqjwMVcPprsFilUoevMLHL8A7JUgDI9izTVLbcy4n1RLnAi65jKlSYdmnDdtX2d41DKCbp3A05moyNBdsscSN1N15JJKWH0xNkphXi2l_JjB4Bq2NeSoQuWfPkpQgB_waC3wzbQNdu17xwpdTKEBoYXyF3U94WPQAgw8eedYDymec6gQQ" alt="Two-tier romantic anniversary cake" class="w-full h-full object-cover" data-stitch-original-src="12c09b8f9fd6b732===../../images/gallery_anniversary_cake.jpg">
+            </div>
+            <div class="rounded-lg overflow-hidden border hairline-border bg-surface-card aspect-[4/3]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAYVny2dUdQ_oJI1fvjUMqb9pEMCllNQRhup7I_5d09l88d5ILhjGbswnJMkWkgD1IkAfmmtVk8vykrKuwdibGsV17wXaxk4XF2JAYC8IPEHXlnGT9c_ZFxRjiFqAsv9THmc8cHnbt6G9eCIpeIlmAn4JLY_4CbQRIefgXopVwPUv-WLCac7ta3P4piUhB4j6fjH_xS2b5LY41bHhWrXLWMPApk9x8umYHG6tbaUtzwvmrl2t4OnYW_9ZF8htB3_UbX4g" alt="Saffron pistachio rasmalai fusion cake" class="w-full h-full object-cover" data-stitch-original-src="b27a5a193e45afb1===../../images/gallery_rasmalai_fusion.jpg">
+            </div>
+            <div class="rounded-lg overflow-hidden border hairline-border bg-surface-card aspect-[4/3]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCIA7zB1RCBLyA1zr7KwOAeVMpr4pRX5Cdma5mBF5m07z_DF8RWvkK0AjE8-eqWEE0laQY9pW7botpfpa9Im2iO-MK_wK1ui_AiO15Vbyb-Bn_aNLFHvPlqH3-POgRZEQLIkgU7EUWUUOwI1ot4BkXfRHopH04ILnwM1qQEZqa0B18j67DYUJjFN-v1JAu8vs9A_s4C4MMy2AWoB3YWNtrf93G_hCgwElWoPQggdqE_W98TOXYsiHeqgalT9ss" alt="Minimalist chocolate bento cake in black gift box" class="w-full h-full object-cover" data-stitch-original-src="4bd6b2f76679be58===../../images/gallery_bento_cake.jpg">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 10. 3 EQUAL-HEIGHT TESTIMONIAL CARDS -->
+      <section id="reviews" class="py-section-lg bg-background">
+        <div class="max-w-[1240px] mx-auto px-10 flex flex-col gap-12">
+          <div class="flex flex-col gap-2">
+            <span class="font-kicker text-kicker-md uppercase text-primary" data-design-text-token="kicker-md">— 4.8★ ON GOOGLE (1,957+ REVIEWS)</span>
+            <h2 class="font-headline text-display-lg text-on-surface" data-design-text-token="display-lg">Loved Across Nagpur.</h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+            <!-- Review 1 -->
+            <article class="h-full rounded-lg bg-surface-card border hairline-border p-7 flex flex-col justify-between gap-6">
+              <div class="flex flex-col gap-4">
+                <div class="flex items-center gap-1 text-gold-highlight" aria-label="5 out of 5 stars">
+                  <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                </div>
+                <p class="font-body text-body-md text-body-text" data-design-text-token="body-md">
+                  “Ordered a 2 kg eggless Belgian truffle cake for my parents’ anniversary. The ganache was velvety, not overly sweet, and the gold lettering matched our invite.”
+                </p>
+              </div>
+              <div class="flex items-center gap-3 pt-4 border-t hairline-border">
+                <span class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-primary text-on-primary font-title text-title-md">R</span>
+                <div class="flex flex-col">
+                  <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Rohan Kulkarni</span>
+                  <span class="font-body text-body-sm text-muted-text" data-design-text-token="body-sm">Google Review</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Review 2 -->
+            <article class="h-full rounded-lg bg-surface-card border hairline-border p-7 flex flex-col justify-between gap-6">
+              <div class="flex flex-col gap-4">
+                <div class="flex items-center gap-1 text-gold-highlight" aria-label="5 out of 5 stars">
+                  <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                </div>
+                <p class="font-body text-body-md text-body-text" data-design-text-token="body-md">
+                  “Best custom cake studio near Ravinagar Square! I sent a Pinterest reference on WhatsApp at noon and picked up an identical, super-fresh cake by 6 PM.”
+                </p>
+              </div>
+              <div class="flex items-center gap-3 pt-4 border-t hairline-border">
+                <span class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-primary text-on-primary font-title text-title-md">A</span>
+                <div class="flex flex-col">
+                  <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Ananya Deshpande</span>
+                  <span class="font-body text-body-sm text-muted-text" data-design-text-token="body-sm">Google Review</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Review 3 -->
+            <article class="h-full rounded-lg bg-surface-card border hairline-border p-7 flex flex-col justify-between gap-6">
+              <div class="flex flex-col gap-4">
+                <div class="flex items-center gap-1 text-gold-highlight" aria-label="5 out of 5 stars">
+                  <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                </div>
+                <p class="font-body text-body-md text-body-text" data-design-text-token="body-md">
+                  “Their saffron rasmalai fusion cake and hazelnut truffle cupcakes are a ritual for every family celebration in our home. Always fresh and reliable.”
+                </p>
+              </div>
+              <div class="flex items-center gap-3 pt-4 border-t hairline-border">
+                <span class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-primary text-on-primary font-title text-title-md">S</span>
+                <div class="flex flex-col">
+                  <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Siddharth Joshi</span>
+                  <span class="font-body text-body-sm text-muted-text" data-design-text-token="body-sm">Google Review</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 11. FAQ ACCORDION (CENTERED 820px) -->
+      <section id="faq" class="py-section-lg bg-surface-band border-t hairline-border">
+        <div class="max-w-[820px] mx-auto px-10 flex flex-col gap-10">
+          <div class="flex flex-col items-center text-center gap-2">
+            <span class="font-kicker text-kicker-md uppercase text-primary" data-design-text-token="kicker-md">— QUESTIONS</span>
+            <h2 class="font-headline text-display-lg text-on-surface" data-design-text-token="display-lg">Frequently Asked.</h2>
+          </div>
+
+          <div class="divide-y divide-border-hairline border-y border-border-hairline" id="faq-list">
+            <!-- Item 1 (Expanded) -->
+            <details open class="faq-item py-6 group">
+              <summary class="flex cursor-pointer list-none items-center justify-between gap-4">
+                <span class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Are all your cakes available in 100% eggless options?</span>
+                <span class="faq-icon-wrap inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-primary bg-primary/10 text-primary">
+                  <svg class="h-4 w-4 icon-minus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                  <svg class="h-4 w-4 icon-plus hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                </span>
+              </summary>
+              <div class="pt-3 pr-12">
+                <p class="font-body text-body-md text-body-text" data-design-text-token="body-md">
+                  Yes. Every signature sponge—from Belgian dark chocolate truffle to saffron rasmalai and Biscoff caramel—is baked 100% eggless in dedicated trays on request.
+                </p>
+              </div>
+            </details>
+
+            <!-- Item 2 -->
+            <details class="faq-item py-6 group">
+              <summary class="flex cursor-pointer list-none items-center justify-between gap-4">
+                <span class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">How early should I place a custom theme cake inquiry?</span>
+                <span class="faq-icon-wrap inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full border hairline-border text-on-surface">
+                  <svg class="h-4 w-4 icon-minus hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                  <svg class="h-4 w-4 icon-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                </span>
+              </summary>
+              <div class="pt-3 pr-12">
+                <p class="font-body text-body-md text-body-text" data-design-text-token="body-md">
+                  We recommend 24–48 hours for custom sculpted or photo cakes, and 5 days for multi-tier wedding cakes. Selected signature flavours are also available for same-day pickup.
+                </p>
+              </div>
+            </details>
+
+            <!-- Item 3 -->
+            <details class="faq-item py-6 group">
+              <summary class="flex cursor-pointer list-none items-center justify-between gap-4">
+                <span class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Do you deliver across Nagpur or only near Ram Nagar?</span>
+                <span class="faq-icon-wrap inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full border hairline-border text-on-surface">
+                  <svg class="h-4 w-4 icon-minus hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                  <svg class="h-4 w-4 icon-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                </span>
+              </summary>
+              <div class="pt-3 pr-12">
+                <p class="font-body text-body-md text-body-text" data-design-text-token="body-md">
+                  We offer store pickup at Ravinagar Square, Ram Nagar, as well as scheduled doorstep delivery across Dharampeth, Civil Lines, Sitabuldi, Bajaj Nagar, and wider Nagpur.
+                </p>
+              </div>
+            </details>
+
+            <!-- Item 4 -->
+            <details class="faq-item py-6 group">
+              <summary class="flex cursor-pointer list-none items-center justify-between gap-4">
+                <span class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Can I send a reference photo on WhatsApp for pricing?</span>
+                <span class="faq-icon-wrap inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full border hairline-border text-on-surface">
+                  <svg class="h-4 w-4 icon-minus hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                  <svg class="h-4 w-4 icon-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                </span>
+              </summary>
+              <div class="pt-3 pr-12">
+                <p class="font-body text-body-md text-body-text" data-design-text-token="body-md">
+                  Yes! Use our Inquiry form or tap WhatsApp Inquiry to share your celebration date, weight, and reference photo for a quick quote.
+                </p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- 12. PRE-FOOTER CTA BANNER (28px rounded) -->
+      <section class="py-section-md bg-background">
+        <div class="max-w-[1240px] mx-auto px-10">
+          <div class="relative rounded-xl overflow-hidden border hairline-border min-h-[340px] flex items-center p-12">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDDlXv7SW2D1Zbnbq649zvejkXhYDQtM3Jx-og9V0DBa8T7R_7_kXWxAWDmXx46j1PaddYrEk7oEXDYR8jpF6Neb3wLlVGP4YNZxiT4qghO-hlwrcsU6_39879IuNgo4gvkAKjbasCJwInYP7dnOfI1OqCrFw_H2cWU92iQke6nY5LUNbesxkr3G9zwQc60e39RCCa_fhTU2r44LOJWm_d8_gcBEkDW003UJIgj69ug0L5BAbdFde8ZhBc" alt="Dark chocolate and caramel cake with warm golden backlight" class="absolute inset-0 w-full h-full object-cover" data-stitch-original-src="b489c0692bd6397f===../../images/cta_banner_cake.jpg">
+            <div class="absolute inset-0 cta-gold-glow"></div>
+
+            <div class="relative z-10 max-w-xl flex flex-col items-start gap-6">
+              <span class="font-kicker text-kicker-md uppercase text-primary" data-design-text-token="kicker-md">— BESPOKE ORDERS</span>
+              <h2 class="font-headline text-display-lg text-on-surface text-balance" data-design-text-token="display-lg">
+                Got a cake idea? Send us a photo.
+              </h2>
+              <div class="flex flex-wrap items-center gap-3 pt-1">
+                <a href="../desktop-inquiry/DesktopInquiry.html" class="inline-flex items-center justify-center rounded-full bg-primary text-on-primary px-6 py-3 font-button text-button-sm uppercase transition-colors duration-state-change hover:bg-gold-highlight">
+                  <span data-design-text-token="button-sm">CALL NOW</span>
+                </a>
+                <a href="../desktop-inquiry/DesktopInquiry.html" class="inline-flex items-center justify-center rounded-full bg-whatsapp text-on-whatsapp px-6 py-3 font-button text-button-sm uppercase transition-opacity duration-state-change hover:opacity-90">
+                  <span data-design-text-token="button-sm">WHATSAPP INQUIRY</span>
+                </a>
+                <a href="../desktop-inquiry/DesktopInquiry.html" class="inline-flex items-center justify-center rounded-full border border-on-surface/30 bg-surface-card/70 backdrop-blur-md text-on-surface px-6 py-3 font-button text-button-sm uppercase transition-colors duration-state-change hover:border-primary hover:text-primary">
+                  <span data-design-text-token="button-sm">OPEN INQUIRY FORM</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 13. 4-COLUMN FOOTER (#120f0e) -->
+    <footer class="bg-surface-band border-t hairline-border pt-16 pb-20">
+      <div class="max-w-[1240px] mx-auto px-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pr-24">
+        <div class="flex flex-col gap-3">
+          <span class="font-display text-title-lg text-on-surface uppercase" data-design-text-token="title-lg">CAKE JOINTS</span>
+          <p class="font-body text-body-sm text-muted-text" data-design-text-token="body-sm">
+            Artisanal custom cake studio in Ram Nagar, Nagpur. Baked fresh daily with Belgian couverture and 100% eggless options.
+          </p>
+        </div>
+
+        <div class="flex flex-col gap-3">
+          <span class="font-kicker text-kicker-sm uppercase text-primary" data-design-text-token="kicker-sm">NAVIGATION</span>
+          <ul class="flex flex-col gap-2 font-body text-body-sm text-body-text">
+            <li><a href="../desktop-homepage/DesktopHomepage.html" class="hover:text-primary transition-colors">Home</a></li>
+            <li><a href="#our-story" class="hover:text-primary transition-colors">Our Story</a></li>
+            <li><a href="#cakes" class="hover:text-primary transition-colors">Cakes</a></li>
+            <li><a href="#gallery" class="hover:text-primary transition-colors">Gallery</a></li>
+            <li><a href="../desktop-inquiry/DesktopInquiry.html" class="hover:text-primary transition-colors">Inquiry &amp; Order</a></li>
+          </ul>
+        </div>
+
+        <div class="flex flex-col gap-3">
+          <span class="font-kicker text-kicker-sm uppercase text-primary" data-design-text-token="kicker-sm">SPECIALTIES</span>
+          <ul class="flex flex-col gap-2 font-body text-body-sm text-body-text">
+            <li>Custom Theme Cakes</li>
+            <li>Belgian Chocolate Truffle</li>
+            <li>Wedding &amp; Tiered Cakes</li>
+            <li>Photo Cakes &amp; Cupcakes</li>
+          </ul>
+        </div>
+
+        <div class="flex flex-col gap-3">
+          <span class="font-kicker text-kicker-sm uppercase text-primary" data-design-text-token="kicker-sm">VISIT &amp; CONTACT</span>
+          <p class="font-body text-body-sm text-body-text" data-design-text-token="body-sm">Ram Nagar, Ravinagar Square, Nagpur, Maharashtra</p>
+          <p class="font-kicker text-kicker-md text-gold-highlight tabular-nums" data-design-text-token="kicker-md">+91 XXXXX XXXXX</p>
+          <p class="font-body text-body-sm text-muted-text" data-design-text-token="body-sm">Open Daily · 10:00 AM – 10:00 PM</p>
+        </div>
+      </div>
+
+      <div class="max-w-[1240px] mx-auto px-10 mt-12 pt-6 border-t hairline-border flex flex-wrap items-center justify-between gap-4 pr-24">
+        <span class="font-body text-body-sm text-muted-text" data-design-text-token="body-sm">© 2026 Cake Joints, Nagpur. Client Presentation Mockup.</span>
+        <span class="font-kicker text-kicker-sm uppercase text-muted-text" data-design-text-token="kicker-sm">4.8★ RATED · RAM NAGAR</span>
+      </div>
+    </footer>
+
+    <!-- Fixed 60px Green Pulsing WhatsApp FAB -->
+    <a href="../desktop-inquiry/DesktopInquiry.html" aria-label="WhatsApp Inquiry" class="whatsapp-fab fixed bottom-6 right-6 z-50 inline-flex h-[60px] w-[60px] items-center justify-center rounded-full bg-whatsapp text-on-whatsapp shadow-2xl transition-transform duration-state-change hover:scale-105">
+      <svg class="h-7 w-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+      </svg>
+    </a>
+
+  </div>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById('hero-video-toggle');
+      var frame = document.getElementById('hero-video-frame');
+      var iconPause = document.getElementById('icon-pause');
+      var iconPlay = document.getElementById('icon-play');
+      if (toggle && frame) {
+        toggle.addEventListener('click', function () {
+          var isPaused = frame.classList.toggle('paused');
+          iconPause.classList.toggle('hidden', isPaused);
+          iconPlay.classList.toggle('hidden', !isPaused);
+          toggle.setAttribute('aria-label', isPaused ? 'Play background video' : 'Pause background video');
+        });
+      }
+
+      var items = document.querySelectorAll('.faq-item');
+      items.forEach(function (item) {
+        item.addEventListener('toggle', function () {
+          var wrap = item.querySelector('.faq-icon-wrap');
+          var minus = item.querySelector('.icon-minus');
+          var plus = item.querySelector('.icon-plus');
+          if (item.open) {
+            wrap.classList.add('border-primary', 'bg-primary/10', 'text-primary');
+            wrap.classList.remove('hairline-border', 'text-on-surface');
+            minus.classList.remove('hidden');
+            plus.classList.add('hidden');
+          } else {
+            wrap.classList.remove('border-primary', 'bg-primary/10', 'text-primary');
+            wrap.classList.add('hairline-border', 'text-on-surface');
+            minus.classList.add('hidden');
+            plus.classList.remove('hidden');
+          }
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

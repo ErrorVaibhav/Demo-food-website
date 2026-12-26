@@ -1,0 +1,239 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cake Joints — Mobile Hero View</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="9a7c7e808432ba04===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'background': '#0b0909',
+        'surface-band': '#120f0e',
+        'surface-card': '#1a1514',
+        'surface-elevated': '#241d1b',
+        'border-hairline': '#282220',
+        'primary': '#E5A93C',
+        'on-primary': '#0b0909',
+        'gold-highlight': '#F4C76B',
+        'whatsapp': '#22c35e',
+        'on-whatsapp': '#061b0c',
+        'on-surface': '#FFFDF9',
+        'body-text': '#d6cdc4',
+        'muted-text': '#a69a8e',
+        'outline': '#504535',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '18px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-md': '80px',
+        'section-lg': '112px',
+        'page-margin': '40px',
+      },
+      fontFamily: {
+        'display': ['"Sora"', 'sans-serif'],
+        'headline': ['"Sora"', 'sans-serif'],
+        'title': ['"Sora"', 'sans-serif'],
+        'stat': ['"Oswald"', 'sans-serif'],
+        'kicker': ['"Oswald"', 'sans-serif'],
+        'button': ['"Oswald"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['64px', { lineHeight: '68px', letterSpacing: '-1.5px', fontWeight: '800' }],
+        'display-xl-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.75px', fontWeight: '800' }],
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-1px', fontWeight: '800' }],
+        'display-lg-mobile': ['30px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.75px', fontWeight: '800' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '-0.4px', fontWeight: '800' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'stat-num': ['44px', { lineHeight: '48px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'stat-num-mobile': ['30px', { lineHeight: '34px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'kicker-md': ['14px', { lineHeight: '18px', letterSpacing: '2px', fontWeight: '600' }],
+        'kicker-sm': ['12px', { lineHeight: '16px', letterSpacing: '1.8px', fontWeight: '600' }],
+        'button-lg': ['14px', { lineHeight: '18px', letterSpacing: '1.4px', fontWeight: '600' }],
+        'button-sm': ['12px', { lineHeight: '16px', letterSpacing: '1.2px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <style>
+    .mobile-hero-scrim {
+      background:
+        linear-gradient(180deg, rgba(11, 9, 9, 0.72) 0%, rgba(11, 9, 9, 0.28) 34%, rgba(11, 9, 9, 0.88) 72%, rgba(11, 9, 9, 0.98) 100%);
+    }
+    .hairline-border {
+      border-color: rgba(255, 248, 240, 0.09);
+    }
+    @keyframes kenburns {
+      0% { transform: scale(1) translate3d(0, 0, 0); }
+      50% { transform: scale(1.06) translate3d(-1%, -1%, 0); }
+      100% { transform: scale(1) translate3d(0, 0, 0); }
+    }
+    .video-motion {
+      animation: kenburns 18s ease-in-out infinite;
+    }
+    .video-motion.paused {
+      animation-play-state: paused;
+    }
+  </style>
+</head>
+<body class="bg-background text-body-text font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-screen flex flex-col relative overflow-hidden">
+
+    <!-- COMPACT TOP NAVBAR -->
+    <header class="sticky top-0 z-40 w-full bg-background/80 backdrop-blur-md border-b hairline-border">
+      <div class="px-5 h-16 flex items-center justify-between gap-4">
+        <a href="../desktop-homepage/DesktopHomepage.html" class="flex items-center gap-2.5">
+          <span class="inline-flex h-8 w-8 items-center justify-center rounded-full border border-primary/40 bg-surface-card text-primary">
+            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8"></path>
+              <path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1"></path>
+              <path d="M2 21h20"></path>
+            </svg>
+          </span>
+          <span class="font-display text-title-md tracking-tight text-on-surface uppercase" data-design-text-token="title-md">CAKE JOINTS</span>
+        </a>
+
+        <div class="flex items-center gap-2">
+          <a href="../desktop-inquiry/DesktopInquiry.html" class="rounded-full bg-primary text-on-primary px-4 py-2 font-button text-button-sm uppercase" data-design-text-token="button-sm">INQUIRE</a>
+          <button type="button" aria-label="Open navigation menu" class="inline-flex h-9 w-9 items-center justify-center rounded-full border hairline-border bg-surface-card text-on-surface">
+            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="4" y1="7" x2="20" y2="7"></line>
+              <line x1="4" y1="12" x2="20" y2="12"></line>
+              <line x1="4" y1="17" x2="20" y2="17"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- VERTICAL CROP OF VIDEO HERO -->
+    <main class="flex-1 relative flex flex-col justify-end pb-24">
+      <div class="absolute inset-0 overflow-hidden">
+        <img id="mobile-video-frame" src="https://lh3.googleusercontent.com/aida/ALJJyrDK9IsllEGTpEEea2dBl8FkDRN0KyNJMVcoZ6QXQuxGlOKeRjJXDhDags5rW6eFIxcd9jdRf4AoLMunrasLUfIRRStMqmOKFJOUOdo7k4sichk36wf126m4Vnjhw1OZH8Z5sYg1jIM29dr44bETlK1Rhe1qvo0vE1_f9jbKpMJHkuGOw8L7VY6n0wfCBy2cAoDTeVH2pXZVsaNO-UX3x2rO5tQBTd2xvAEx8QVAFzoXf_-wbDG-zf_eM6XdMA" alt="Slow-motion chocolate ganache pouring over a luxury cake" class="video-motion w-full h-full object-cover object-center" data-stitch-original-src="a40f059936662a80===../../images/hero_ganache_pour.jpg">
+        <div class="absolute inset-0 mobile-hero-scrim"></div>
+      </div>
+
+      <!-- Pause Toggle Top-Right of Hero -->
+      <button id="mobile-video-toggle" type="button" aria-label="Pause background video" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="absolute top-5 right-5 z-20 inline-flex h-10 w-10 items-center justify-center rounded-full border hairline-border bg-surface-card/75 backdrop-blur-md text-on-surface">
+        <svg id="m-icon-pause" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="6" y="4" width="4" height="16" rx="1"></rect>
+          <rect x="14" y="4" width="4" height="16" rx="1"></rect>
+        </svg>
+        <svg id="m-icon-play" class="h-4 w-4 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polygon points="6 4 20 12 6 20 6 4"></polygon>
+        </svg>
+      </button>
+
+      <!-- Hero Copy & Buttons -->
+      <div class="relative z-10 px-5 pt-16 pb-6 flex flex-col items-start gap-4">
+        <div class="inline-flex items-center gap-2 rounded-full border hairline-border bg-surface-card/80 backdrop-blur-md px-3.5 py-1.5">
+          <span class="font-kicker text-kicker-sm uppercase text-gold-highlight" data-design-text-token="kicker-sm">4.8★</span>
+          <span class="font-body text-label-sm text-body-text" data-design-text-token="label-sm">1,957+ Nagpur Reviews</span>
+        </div>
+
+        <span class="font-kicker text-kicker-sm uppercase text-primary" data-design-text-token="kicker-sm">— RAM NAGAR · NAGPUR</span>
+
+        <h1 class="font-display text-display-xl-mobile text-on-surface uppercase tracking-tight" data-design-text-token="display-xl-mobile">
+          CRAFTED<br>
+          <span class="text-gold-highlight">FRESH.</span><br>
+          BAKED DAILY.
+        </h1>
+
+        <p class="font-body text-body-md text-body-text text-pretty" data-design-text-token="body-md">
+          Bespoke celebration cakes, Belgian chocolate truffles, and 100% eggless bakes made to order in Ram Nagar.
+        </p>
+
+        <div class="w-full flex flex-col gap-2.5 pt-1">
+          <a href="../desktop-inquiry/DesktopInquiry.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center rounded-full bg-primary text-on-primary px-6 py-3.5 font-button text-button-lg uppercase">
+            <span data-design-text-token="button-lg">SEND INQUIRY →</span>
+          </a>
+
+          <a href="../desktop-inquiry/DesktopInquiry.html" data-component-id="button-whatsapp" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center gap-2 rounded-full bg-whatsapp text-on-whatsapp px-6 py-3.5 font-button text-button-lg uppercase">
+            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+            </svg>
+            <span data-design-text-token="button-lg">WHATSAPP INQUIRY</span>
+          </a>
+        </div>
+      </div>
+    </main>
+
+    <!-- FIXED BOTTOM SPLIT ACTION BAR -->
+    <div class="fixed bottom-0 inset-x-0 z-50 grid grid-cols-2 border-t hairline-border shadow-2xl">
+      <a href="../desktop-inquiry/DesktopInquiry.html" class="flex items-center justify-center gap-2 bg-primary text-on-primary py-4 font-button text-button-lg uppercase">
+        <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path>
+        </svg>
+        <span data-design-text-token="button-lg">CALL NOW</span>
+      </a>
+
+      <a href="../desktop-inquiry/DesktopInquiry.html" class="flex items-center justify-center gap-2 bg-whatsapp text-on-whatsapp py-4 font-button text-button-lg uppercase">
+        <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+        </svg>
+        <span data-design-text-token="button-lg">WHATSAPP</span>
+      </a>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById('mobile-video-toggle');
+      var frame = document.getElementById('mobile-video-frame');
+      var iconPause = document.getElementById('m-icon-pause');
+      var iconPlay = document.getElementById('m-icon-play');
+      if (toggle && frame) {
+        toggle.addEventListener('click', function () {
+          var isPaused = frame.classList.toggle('paused');
+          iconPause.classList.toggle('hidden', isPaused);
+          iconPlay.classList.toggle('hidden', !isPaused);
+          toggle.setAttribute('aria-label', isPaused ? 'Play background video' : 'Pause background video');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

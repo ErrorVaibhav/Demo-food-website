@@ -1,0 +1,6 @@
+{
+  "name": "Cake Studio Nagpur",
+  "description": "Custom artisanal cake studio near Zero Mile, Nagpur. Explore signature celebration cakes, Belgian chocolate truffles, 100% eggless bakes, find us on Google Maps, and send a verified WhatsApp cake inquiry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
