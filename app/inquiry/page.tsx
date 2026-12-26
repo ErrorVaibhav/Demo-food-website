@@ -4,7 +4,6 @@ import { SiteHeader } from '@/components/SiteHeader';
 import { SiteFooter } from '@/components/SiteFooter';
 import { InquiryFormExperience } from '@/components/InquiryFormExperience';
 
-export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = {
   title: 'Send Your Cake Inquiry — Zero Mile, Nagpur',
