@@ -5,6 +5,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { MessageCircle, Phone, ArrowDown, Pause, Play } from 'lucide-react';
 import { CallStudioModal } from './CallStudioModal';
+import { STUDIO_IMAGES } from '@/lib/cake-data';
 
 export function HeroSection() {
   const [paused, setPaused] = useState(false);
@@ -16,12 +17,12 @@ export function HeroSection() {
         {/* Animated Full-Bleed Hero Visual */}
         <div className="absolute inset-0 overflow-hidden bg-[#120f0e]">
           <Image
-            src="/images/hero_ganache_pour.jpg"
+            src={STUDIO_IMAGES.heroGanachePour}
             alt="Slow-motion dark Belgian chocolate ganache pouring over a luxury cake"
             fill
             priority
+            unoptimized
             sizes="100vw"
-            referrerPolicy="no-referrer"
             className={`video-motion object-cover object-center ${paused ? 'paused' : ''}`}
           />
           <div className="hidden lg:block absolute inset-0 hero-scrim" />

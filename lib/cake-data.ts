@@ -1,3 +1,32 @@
+import type { StaticImageData } from 'next/image';
+import heroGanachePour from '@/public/images/hero_ganache_pour.jpg';
+import storyDecorating from '@/public/images/story_decorating.jpg';
+import showcaseCustomCake from '@/public/images/showcase_custom_cake.jpg';
+import showcaseWeddingCake from '@/public/images/showcase_wedding_cake.jpg';
+import visitBakeryDisplay from '@/public/images/visit_bakery_display.jpg';
+import artisanIngredientsFusion from '@/public/images/artisan_ingredients_fusion.jpg';
+import galleryMirrorGlaze from '@/public/images/gallery_mirror_glaze.jpg';
+import galleryCupcakeBox from '@/public/images/gallery_cupcake_box.jpg';
+import galleryBerryDrip from '@/public/images/gallery_berry_drip.jpg';
+import galleryAnniversaryTier from '@/public/images/gallery_anniversary_tier.jpg';
+import galleryRasmalaiFusion from '@/public/images/gallery_rasmalai_fusion.jpg';
+import galleryBentoCake from '@/public/images/gallery_bento_cake.jpg';
+
+export const STUDIO_IMAGES = {
+  heroGanachePour,
+  storyDecorating,
+  showcaseCustomCake,
+  showcaseWeddingCake,
+  visitBakeryDisplay,
+  artisanIngredientsFusion,
+  galleryMirrorGlaze,
+  galleryCupcakeBox,
+  galleryBerryDrip,
+  galleryAnniversaryTier,
+  galleryRasmalaiFusion,
+  galleryBentoCake,
+};
+
 export const STUDIO_INFO = {
   name: 'Cake Studio',
   phoneDisplayShort: '+91 XXXXX XXXXX',
@@ -21,7 +50,7 @@ export interface SignatureCollection {
   description: string;
   categoryValue: string;
   defaultFlavour: string;
-  image: string;
+  image: StaticImageData;
   imageAlt: string;
   imagePosition?: string;
 }
@@ -34,7 +63,7 @@ export const SIGNATURE_COLLECTIONS: SignatureCollection[] = [
     description: 'Sculpted tiers, hand-piped florals, and bespoke birthday centrepieces.',
     categoryValue: 'Custom Theme Cake',
     defaultFlavour: 'Roasted Hazelnut Praline',
-    image: '/images/showcase_custom_cake.jpg',
+    image: showcaseCustomCake,
     imageAlt: 'Custom sculpted celebration cake with caramel drip and gold leaf',
     imagePosition: 'center',
   },
@@ -45,7 +74,7 @@ export const SIGNATURE_COLLECTIONS: SignatureCollection[] = [
     description: 'Rich dark cocoa sponge layered with glossy slow-poured ganache.',
     categoryValue: 'Belgian Chocolate Truffle',
     defaultFlavour: 'Belgian Dark Truffle',
-    image: '/images/hero_ganache_pour.jpg',
+    image: heroGanachePour,
     imageAlt: 'Belgian dark chocolate truffle cake with mirror ganache glaze',
     imagePosition: '60% center',
   },
@@ -56,7 +85,7 @@ export const SIGNATURE_COLLECTIONS: SignatureCollection[] = [
     description: 'Architectural multi-tier cakes crafted for receptions and anniversaries.',
     categoryValue: 'Wedding / Multi-Tier',
     defaultFlavour: 'Biscoff Salted Caramel',
-    image: '/images/showcase_wedding_cake.jpg',
+    image: showcaseWeddingCake,
     imageAlt: 'Three-tier ivory and gold-flecked wedding cake',
     imagePosition: 'center',
   },
@@ -69,7 +98,7 @@ export interface GalleryItem {
   flavour: string;
   weightSuggestion: string;
   description: string;
-  image: string;
+  image: StaticImageData;
   imageAlt: string;
   objectPosition?: string;
 }
@@ -83,7 +112,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     weightSuggestion: '1 kg',
     description:
       'Triple-layer dark couverture sponge sealed under a warm mirror glaze with chocolate shards and gold macarons.',
-    image: '/images/gallery_mirror_glaze.jpg',
+    image: galleryMirrorGlaze,
     imageAlt: 'Sleek dark Belgian chocolate mirror-glaze celebration cake with gold macarons',
     objectPosition: 'center center',
   },
@@ -95,7 +124,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     weightSuggestion: '0.5 kg',
     description:
       'Six handcrafted gourmet cupcakes piped with Belgian dark ganache, salted caramel rosettes, and hazelnut praline crumble.',
-    image: '/images/gallery_cupcake_box.jpg',
+    image: galleryCupcakeBox,
     imageAlt: 'Open matte black gift box with six gourmet chocolate and caramel cupcakes',
     objectPosition: 'center center',
   },
@@ -107,7 +136,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     weightSuggestion: '1.5 kg',
     description:
       'Velvety cocoa sponge layered with berry compote, rich chocolate drip, fresh blackberries, raspberries, and dark chocolate curls.',
-    image: '/images/gallery_berry_drip.jpg',
+    image: galleryBerryDrip,
     imageAlt: 'Dark chocolate ganache berry drip cake topped with blackberries and raspberries',
     objectPosition: 'center center',
   },
@@ -119,7 +148,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     weightSuggestion: '3 kg+',
     description:
       'Palette-knife ridged ivory and soft blush buttercream tiers accented with torn gold leaf and dried botanicals.',
-    image: '/images/gallery_anniversary_tier.jpg',
+    image: galleryAnniversaryTier,
     imageAlt: 'Two-tier champagne ivory and blush buttercream anniversary cake with gold leaf',
     objectPosition: 'center 35%',
   },
@@ -131,7 +160,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     weightSuggestion: '1 kg',
     description:
       'Fragrant cardamom cream sponge layered with saffron milk soak, crushed green pistachios, rose petals, and edible gold leaf.',
-    image: '/images/gallery_rasmalai_fusion.jpg',
+    image: galleryRasmalaiFusion,
     imageAlt: 'Saffron pistachio rasmalai fusion cake garnished with rose petals and pistachios',
     objectPosition: 'center center',
   },
@@ -143,7 +172,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     weightSuggestion: '0.5 kg',
     description:
       'Minimalist celebration bento cake presented in a matte black gift box tied with a champagne satin ribbon.',
-    image: '/images/gallery_bento_cake.jpg',
+    image: galleryBentoCake,
     imageAlt: 'Minimalist round chocolate cream bento cake in a black gift box with ribbon',
     objectPosition: 'center center',
   },

@@ -12,6 +12,7 @@ import {
   MARQUEE_ITEMS,
   SIGNATURE_COLLECTIONS,
   SPECIALTY_TAGS,
+  STUDIO_IMAGES,
   TESTIMONIALS,
 } from '@/lib/cake-data';
 
@@ -84,11 +85,11 @@ export default function HomePage() {
             <div className="lg:col-span-6 relative">
               <div className="relative h-[360px] sm:h-[460px] rounded-[18px] overflow-hidden border hairline-border bg-surface-card">
                 <Image
-                  src="/images/story_decorating.jpg"
+                  src={STUDIO_IMAGES.storyDecorating}
                   alt="Pastry chef piping caramel buttercream rosettes on a custom cake"
                   fill
+                  unoptimized
                   sizes="(max-width: 1024px) 100vw, 50vw"
-                  referrerPolicy="no-referrer"
                   className="object-cover"
                 />
               </div>
@@ -203,8 +204,8 @@ export default function HomePage() {
                     src={col.image}
                     alt={col.imageAlt}
                     fill
+                    unoptimized
                     sizes="(max-width: 768px) 100vw, 33vw"
-                    referrerPolicy="no-referrer"
                     style={{ objectPosition: col.imagePosition ?? 'center' }}
                     className="object-cover transition-transform duration-300 group-hover:scale-105"
                   />
@@ -262,11 +263,11 @@ export default function HomePage() {
               {/* Left Photo + Frosted Badge */}
               <div className="lg:col-span-5 relative min-h-[300px] lg:min-h-[380px]">
                 <Image
-                  src="/images/visit_bakery_display.jpg"
+                  src={STUDIO_IMAGES.visitBakeryDisplay}
                   alt="Artisanal cake studio display counter near Zero Mile, Nagpur"
                   fill
+                  unoptimized
                   sizes="(max-width: 1024px) 100vw, 42vw"
-                  referrerPolicy="no-referrer"
                   className="object-cover"
                 />
                 <div className="absolute top-5 left-5 rounded-full bg-background/80 backdrop-blur-md border hairline-border px-4 py-2">
@@ -350,11 +351,11 @@ export default function HomePage() {
             <div className="lg:col-span-6 relative order-1 lg:order-2">
               <div className="relative h-[340px] sm:h-[440px] rounded-[18px] overflow-hidden border hairline-border bg-surface-card">
                 <Image
-                  src="/images/artisan_ingredients_fusion.jpg"
+                  src={STUDIO_IMAGES.artisanIngredientsFusion}
                   alt="Belgian dark chocolate slabs, vanilla pods, saffron, and fresh berries"
                   fill
+                  unoptimized
                   sizes="(max-width: 1024px) 100vw, 50vw"
-                  referrerPolicy="no-referrer"
                   className="object-cover"
                 />
               </div>
@@ -450,11 +451,11 @@ export default function HomePage() {
           <div className="max-w-[1240px] mx-auto px-5 sm:px-8 lg:px-10">
             <div className="relative rounded-[28px] overflow-hidden border hairline-border min-h-[320px] lg:min-h-[340px] flex items-center p-8 sm:p-12">
               <Image
-                src="/images/hero_ganache_pour.jpg"
+                src={STUDIO_IMAGES.heroGanachePour}
                 alt="Dark chocolate and caramel cake with warm golden backlight"
                 fill
+                unoptimized
                 sizes="(max-width: 1240px) 100vw, 1240px"
-                referrerPolicy="no-referrer"
                 className="object-cover object-[75%_30%]"
               />
               <div className="absolute inset-0 cta-gold-glow" />

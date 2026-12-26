@@ -51,8 +51,8 @@ export function GalleryLightboxSection() {
                 src={item.image}
                 alt={item.imageAlt}
                 fill
+                unoptimized
                 sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                referrerPolicy="no-referrer"
                 style={{ objectPosition: item.objectPosition ?? 'center' }}
                 className="object-cover transition-transform duration-300 group-hover:scale-105"
               />
@@ -96,8 +96,8 @@ export function GalleryLightboxSection() {
                   src={selectedItem.image}
                   alt={selectedItem.imageAlt}
                   fill
+                  unoptimized
                   sizes="(max-width: 768px) 100vw, 672px"
-                  referrerPolicy="no-referrer"
                   style={{ objectPosition: selectedItem.objectPosition ?? 'center' }}
                   className="object-cover"
                 />
