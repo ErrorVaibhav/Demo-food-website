@@ -15,7 +15,6 @@ import {
   TESTIMONIALS,
 } from '@/lib/cake-data';
 
-export const dynamic = 'force-dynamic';
 
 const COMPACT_TILES = [
   {
