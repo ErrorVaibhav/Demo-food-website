@@ -148,17 +148,29 @@ export function SiteHeader({ activeRoute }: SiteHeaderProps) {
             </button>
           </div>
         </div>
+      </header>
 
-        {/* Mobile Drawer Navigation */}
-        <AnimatePresence>
-          {mobileMenuOpen && (
+      {/* Mobile Drawer Navigation (fixed overlay outside header so header height stays 72px) */}
+      <AnimatePresence>
+        {mobileMenuOpen && (
+          <>
+            <motion.button
+              type="button"
+              aria-label="Close navigation menu"
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              exit={{ opacity: 0 }}
+              transition={{ duration: 0.16 }}
+              onClick={() => setMobileMenuOpen(false)}
+              className="lg:hidden fixed top-[72px] inset-x-0 bottom-0 z-30 bg-black/50 backdrop-blur-[2px] cursor-default"
+            />
             <motion.nav
               aria-label="Mobile navigation"
               initial={{ opacity: 0, y: -8 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: -8 }}
               transition={{ duration: 0.18, ease: [0.16, 1, 0.3, 1] }}
-              className="lg:hidden border-t hairline-border bg-surface-band/95 backdrop-blur-lg px-5 py-4"
+              className="lg:hidden fixed top-[72px] inset-x-0 z-40 max-h-[calc(100svh-72px)] overflow-y-auto border-b border-t hairline-border bg-surface-band/95 backdrop-blur-lg px-5 py-4 shadow-2xl"
             >
               <div className="flex flex-col gap-1">
                 {NAV_LINKS.map((link) => {
@@ -209,9 +221,9 @@ export function SiteHeader({ activeRoute }: SiteHeaderProps) {
                 </button>
               </div>
             </motion.nav>
-          )}
-        </AnimatePresence>
-      </header>
+          </>
+        )}
+      </AnimatePresence>
 
       <CallStudioModal open={callModalOpen} onClose={() => setCallModalOpen(false)} />
     </>
