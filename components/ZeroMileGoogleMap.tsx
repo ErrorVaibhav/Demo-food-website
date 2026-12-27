@@ -152,29 +152,41 @@ export function ZeroMileGoogleMap({
 
   if (!apiKey) {
     return (
-      <div
-        className={`${heightClassName} w-full bg-surface-band flex flex-col items-center justify-center p-6 text-center gap-3`}
-      >
-        <span className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-primary/40 bg-surface-card text-primary">
-          <MapPin className="h-5 w-5" strokeWidth={1.7} aria-hidden="true" />
-        </span>
-        <div className="flex flex-col gap-1">
-          <p className="font-title text-[16px] font-bold text-on-surface">
-            Zero Mile Stone, Nagpur
-          </p>
-          <p className="font-body text-[13px] text-muted-text">
-            Google Maps preview is awaiting API key configuration.
-          </p>
+      <div className="w-full flex flex-col">
+        <div className={`relative w-full ${heightClassName} bg-surface-band overflow-hidden`}>
+          <iframe
+            title="Zero Mile Stone, Nagpur — Google Maps"
+            src="https://maps.google.com/maps?q=Zero%20Mile%20Stone%2C%20Nagpur%2C%20Maharashtra%2C%20India&t=&z=15&ie=UTF8&iwloc=&output=embed"
+            loading="lazy"
+            referrerPolicy="no-referrer-when-downgrade"
+            allowFullScreen
+            className="w-full h-full border-0"
+          />
         </div>
-        <a
-          href={STUDIO_INFO.googleMapsFallbackUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="inline-flex items-center gap-1.5 rounded-full bg-primary text-on-primary px-5 py-2.5 font-button text-[12px] tracking-[1.2px] font-semibold uppercase hover:bg-gold-highlight transition-colors"
-        >
-          <span>Open in Google Maps</span>
-          <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
-        </a>
+        <div className="px-5 py-4 bg-surface-card border-t hairline-border flex flex-wrap items-center justify-between gap-3">
+          <div className="flex items-center gap-3 min-w-0">
+            <span className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-primary/40 bg-surface-band text-primary shrink-0">
+              <MapPin className="h-4 w-4" strokeWidth={1.7} aria-hidden="true" />
+            </span>
+            <div className="flex flex-col gap-0.5 min-w-0">
+              <span className="font-label text-[13px] font-semibold text-on-surface truncate">
+                Zero Mile Stone, Nagpur
+              </span>
+              <span className="font-body text-[12px] text-muted-text truncate">
+                {STUDIO_INFO.address}
+              </span>
+            </div>
+          </div>
+          <a
+            href={STUDIO_INFO.googleMapsFallbackUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1.5 rounded-full border hairline-border bg-surface-band px-4 py-2 font-button text-[11px] tracking-[1.2px] font-semibold uppercase text-gold-highlight hover:border-primary transition-colors whitespace-nowrap shrink-0"
+          >
+            <span>Open in Maps</span>
+            <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+          </a>
+        </div>
       </div>
     );
   }

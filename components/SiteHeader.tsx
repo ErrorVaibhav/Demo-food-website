@@ -11,13 +11,13 @@ interface SiteHeaderProps {
 }
 
 const NAV_LINKS = [
-  { label: 'Home', href: '/', key: 'home' },
-  { label: 'Our Story', href: '/#our-story', key: 'our-story' },
-  { label: 'Cakes', href: '/#cakes', key: 'cakes' },
-  { label: 'Gallery', href: '/#gallery', key: 'gallery' },
-  { label: 'Reviews', href: '/#reviews', key: 'reviews' },
-  { label: 'FAQ', href: '/#faq', key: 'faq' },
-  { label: 'Inquiry', href: '/inquiry', key: 'inquiry' },
+  { label: 'Home', hash: '#top', href: '/', key: 'home' },
+  { label: 'Our Story', hash: '#our-story', href: '/#our-story', key: 'our-story' },
+  { label: 'Cakes', hash: '#cakes', href: '/#cakes', key: 'cakes' },
+  { label: 'Gallery', hash: '#gallery', href: '/#gallery', key: 'gallery' },
+  { label: 'Reviews', hash: '#reviews', href: '/#reviews', key: 'reviews' },
+  { label: 'FAQ', hash: '#faq', href: '/#faq', key: 'faq' },
+  { label: 'Inquiry', hash: null, href: '/inquiry', key: 'inquiry' },
 ] as const;
 
 export function SiteHeader({ activeRoute }: SiteHeaderProps) {
@@ -35,36 +35,62 @@ export function SiteHeader({ activeRoute }: SiteHeaderProps) {
 
   return (
     <>
-      <header className="sticky top-0 z-40 w-full bg-background/80 backdrop-blur-md border-b hairline-border">
-        <div className="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10 h-16 lg:h-20 flex items-center justify-between gap-4 lg:gap-8">
+      <header className="sticky top-0 z-40 w-full bg-background/95 backdrop-blur-md border-b hairline-border">
+        <div className="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10 h-[72px] lg:h-[84px] flex items-center justify-between gap-4 lg:gap-8">
           {/* Brand Wordmark */}
-          <Link
-            href="/"
-            className="flex items-center gap-2.5 lg:gap-3 shrink-0 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-full pr-2"
-          >
-            <span className="inline-flex h-8 w-8 lg:h-9 lg:w-9 items-center justify-center rounded-full border border-primary/40 bg-surface-card text-primary transition-colors duration-200 group-hover:border-primary">
-              <Cake className="h-4 w-4" strokeWidth={1.6} aria-hidden="true" />
-            </span>
-            <span className="font-display text-[17px] lg:text-[20px] font-bold tracking-tight text-on-surface uppercase whitespace-nowrap">
-              CAKE STUDIO
-            </span>
-          </Link>
+          {activeRoute === 'home' ? (
+            <a
+              href="#top"
+              className="flex items-center gap-3 shrink-0 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-full pr-2"
+            >
+              <span className="inline-flex h-10 w-10 lg:h-11 lg:w-11 items-center justify-center rounded-full border border-primary/45 bg-surface-card text-primary transition-colors duration-200 group-hover:border-primary">
+                <Cake className="h-[18px] w-[18px]" strokeWidth={1.7} aria-hidden="true" />
+              </span>
+              <span className="font-display text-[18px] lg:text-[21px] font-extrabold tracking-[-0.02em] text-on-surface uppercase whitespace-nowrap">
+                CAKE STUDIO
+              </span>
+            </a>
+          ) : (
+            <Link
+              href="/"
+              prefetch={false}
+              className="flex items-center gap-3 shrink-0 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-full pr-2"
+            >
+              <span className="inline-flex h-10 w-10 lg:h-11 lg:w-11 items-center justify-center rounded-full border border-primary/45 bg-surface-card text-primary transition-colors duration-200 group-hover:border-primary">
+                <Cake className="h-[18px] w-[18px]" strokeWidth={1.7} aria-hidden="true" />
+              </span>
+              <span className="font-display text-[18px] lg:text-[21px] font-extrabold tracking-[-0.02em] text-on-surface uppercase whitespace-nowrap">
+                CAKE STUDIO
+              </span>
+            </Link>
+          )}
 
           {/* Centered Desktop Nav */}
-          <nav aria-label="Primary" className="hidden lg:flex items-center gap-7">
+          <nav aria-label="Primary" className="hidden lg:flex items-center gap-7 xl:gap-8">
             {NAV_LINKS.map((link) => {
               const isActive =
                 (activeRoute === 'home' && link.key === 'home') ||
                 (activeRoute === 'inquiry' && link.key === 'inquiry');
+              const className = `py-1 font-label text-[14px] tracking-[0.1px] whitespace-nowrap shrink-0 transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm border-b-2 ${
+                isActive
+                  ? 'text-on-surface font-semibold border-primary'
+                  : 'text-on-surface/85 font-medium hover:text-on-surface border-transparent'
+              }`;
+
+              if (activeRoute === 'home' && link.hash) {
+                return (
+                  <a key={link.key} href={link.hash} className={className}>
+                    {link.label}
+                  </a>
+                );
+              }
+
               return (
                 <Link
                   key={link.key}
                   href={link.href}
-                  className={`py-1 font-label text-[13px] font-medium tracking-[0.1px] whitespace-nowrap shrink-0 transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm ${
-                    isActive
-                      ? 'text-on-surface border-b-2 border-primary'
-                      : 'text-body-text hover:text-on-surface border-b-2 border-transparent'
-                  }`}
+                  prefetch={link.hash ? false : undefined}
+                  className={className}
                 >
                   {link.label}
                 </Link>
@@ -73,27 +99,27 @@ export function SiteHeader({ activeRoute }: SiteHeaderProps) {
           </nav>
 
           {/* Desktop Right Actions */}
-          <div className="hidden lg:flex items-center gap-3 shrink-0">
+          <div className="hidden lg:flex items-center gap-3.5 shrink-0">
             <button
               type="button"
               onClick={() => setCallModalOpen(true)}
-              className="inline-flex items-center gap-2 px-3 py-2 font-label text-[13px] font-medium text-on-surface hover:text-primary transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-full"
+              className="inline-flex items-center gap-2 px-3 py-2 font-label text-[14px] font-semibold text-on-surface hover:text-primary transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-full"
             >
-              <Phone className="h-4 w-4 text-primary" strokeWidth={1.6} aria-hidden="true" />
+              <Phone className="h-[18px] w-[18px] text-primary" strokeWidth={1.7} aria-hidden="true" />
               <span>Call Now</span>
             </button>
 
             <Link
               href={activeRoute === 'inquiry' ? '#whatsapp-card' : '/inquiry#whatsapp-card'}
               aria-label="WhatsApp Inquiry"
-              className="inline-flex h-10 w-10 items-center justify-center rounded-full bg-whatsapp text-on-whatsapp transition-opacity duration-150 hover:opacity-90 shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-whatsapp"
+              className="inline-flex h-11 w-11 items-center justify-center rounded-full bg-whatsapp text-on-whatsapp transition-opacity duration-150 hover:opacity-90 shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-whatsapp"
             >
-              <MessageCircle className="h-4 w-4" strokeWidth={1.8} aria-hidden="true" />
+              <MessageCircle className="h-[18px] w-[18px]" strokeWidth={1.9} aria-hidden="true" />
             </Link>
 
             <Link
               href={activeRoute === 'inquiry' ? '#inquiry-form' : '/inquiry'}
-              className="inline-flex items-center justify-center rounded-full bg-primary text-on-primary px-5 py-2.5 font-button text-[12px] font-semibold tracking-[1.2px] uppercase transition-colors duration-150 hover:bg-gold-highlight whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-highlight"
+              className="inline-flex h-11 items-center justify-center rounded-full bg-primary text-on-primary px-6 font-button text-[13px] font-bold tracking-[1.2px] uppercase transition-colors duration-150 hover:bg-gold-highlight whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-highlight"
             >
               INQUIRE NOW
             </Link>
@@ -102,8 +128,8 @@ export function SiteHeader({ activeRoute }: SiteHeaderProps) {
           {/* Mobile Compact Actions */}
           <div className="flex lg:hidden items-center gap-2 shrink-0">
             <Link
-              href="/inquiry"
-              className="rounded-full bg-primary text-on-primary px-4 py-2 font-button text-[12px] font-semibold tracking-[1.2px] uppercase transition-colors hover:bg-gold-highlight whitespace-nowrap"
+              href={activeRoute === 'inquiry' ? '#inquiry-form' : '/inquiry'}
+              className="rounded-full bg-primary text-on-primary px-4 py-2 font-button text-[12px] font-bold tracking-[1.2px] uppercase transition-colors hover:bg-gold-highlight whitespace-nowrap"
             >
               INQUIRE
             </Link>
@@ -139,16 +165,32 @@ export function SiteHeader({ activeRoute }: SiteHeaderProps) {
                   const isActive =
                     (activeRoute === 'home' && link.key === 'home') ||
                     (activeRoute === 'inquiry' && link.key === 'inquiry');
+                  const className = `px-3 py-2.5 rounded-lg font-label text-[15px] font-medium transition-colors ${
+                    isActive
+                      ? 'text-primary bg-surface-card'
+                      : 'text-body-text hover:text-on-surface hover:bg-surface-card/60'
+                  }`;
+
+                  if (activeRoute === 'home' && link.hash) {
+                    return (
+                      <a
+                        key={link.key}
+                        href={link.hash}
+                        onClick={() => setMobileMenuOpen(false)}
+                        className={className}
+                      >
+                        {link.label}
+                      </a>
+                    );
+                  }
+
                   return (
                     <Link
                       key={link.key}
                       href={link.href}
+                      prefetch={link.hash ? false : undefined}
                       onClick={() => setMobileMenuOpen(false)}
-                      className={`px-3 py-2.5 rounded-lg font-label text-[15px] font-medium transition-colors ${
-                        isActive
-                          ? 'text-primary bg-surface-card'
-                          : 'text-body-text hover:text-on-surface hover:bg-surface-card/60'
-                      }`}
+                      className={className}
                     >
                       {link.label}
                     </Link>

@@ -9,7 +9,7 @@ export function FaqAccordion() {
   const [openId, setOpenId] = useState<string | null>(FAQ_ITEMS[0].id);
 
   return (
-    <section id="faq" className="py-16 lg:py-28 bg-surface-band border-t hairline-border">
+    <section id="faq" className="scroll-mt-24 py-16 lg:py-28 bg-surface-band border-t hairline-border">
       <div className="max-w-[820px] mx-auto px-5 sm:px-8 lg:px-10 flex flex-col gap-10">
         <div className="flex flex-col items-center text-center gap-2">
           <span className="font-kicker text-[14px] tracking-[2px] font-semibold uppercase text-primary">

@@ -13,7 +13,7 @@ export function HeroSection() {
 
   return (
     <>
-      <section className="relative min-h-[calc(100svh-64px)] lg:min-h-[calc(100svh-80px)] flex items-end lg:items-center overflow-hidden bg-background">
+      <section className="relative min-h-[calc(100svh-72px)] lg:min-h-[calc(100svh-84px)] flex items-end lg:items-center overflow-hidden bg-background">
         {/* Animated Full-Bleed Hero Visual */}
         <div className="absolute inset-0 overflow-hidden bg-[#120f0e]">
           <Image
@@ -124,12 +124,12 @@ export function HeroSection() {
           <ArrowDown className="h-4 w-4" strokeWidth={1.6} aria-hidden="true" />
         </a>
 
-        {/* Circular Frosted Pause/Play Toggle (Top-right mobile, bottom-right desktop) */}
+        {/* Circular Frosted Pause/Play Toggle (Top-right below header, clear of WhatsApp FAB) */}
         <button
           type="button"
           onClick={() => setPaused((prev) => !prev)}
           aria-label={paused ? 'Play background animation' : 'Pause background animation'}
-          className="absolute top-5 right-5 lg:top-auto lg:bottom-8 lg:right-10 z-20 inline-flex h-10 w-10 lg:h-12 lg:w-12 items-center justify-center rounded-full border hairline-border bg-surface-card/75 backdrop-blur-md text-on-surface hover:border-primary hover:text-primary transition-colors duration-150 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+          className="absolute top-5 right-5 lg:top-6 lg:right-8 z-20 inline-flex h-10 w-10 lg:h-12 lg:w-12 items-center justify-center rounded-full border hairline-border bg-surface-card/75 backdrop-blur-md text-on-surface hover:border-primary hover:text-primary transition-colors duration-150 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
         >
           {paused ? (
             <Play className="h-4 w-4 ml-0.5" strokeWidth={1.6} aria-hidden="true" />

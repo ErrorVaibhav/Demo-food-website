@@ -33,24 +33,60 @@ export function SiteFooter({ activeRoute }: SiteFooterProps) {
             </span>
             <ul className="flex flex-col gap-2 font-body text-[13px] leading-[20px] text-body-text">
               <li>
-                <Link href="/" className="hover:text-primary transition-colors">
-                  Home
-                </Link>
+                {activeRoute === 'home' ? (
+                  <a href="#top" className="hover:text-primary transition-colors">
+                    Home
+                  </a>
+                ) : (
+                  <Link href="/" prefetch={false} className="hover:text-primary transition-colors">
+                    Home
+                  </Link>
+                )}
               </li>
               <li>
-                <Link href="/#our-story" className="hover:text-primary transition-colors">
-                  Our Story
-                </Link>
+                {activeRoute === 'home' ? (
+                  <a href="#our-story" className="hover:text-primary transition-colors">
+                    Our Story
+                  </a>
+                ) : (
+                  <Link
+                    href="/#our-story"
+                    prefetch={false}
+                    className="hover:text-primary transition-colors"
+                  >
+                    Our Story
+                  </Link>
+                )}
               </li>
               <li>
-                <Link href="/#cakes" className="hover:text-primary transition-colors">
-                  Cakes
-                </Link>
+                {activeRoute === 'home' ? (
+                  <a href="#cakes" className="hover:text-primary transition-colors">
+                    Cakes
+                  </a>
+                ) : (
+                  <Link
+                    href="/#cakes"
+                    prefetch={false}
+                    className="hover:text-primary transition-colors"
+                  >
+                    Cakes
+                  </Link>
+                )}
               </li>
               <li>
-                <Link href="/#gallery" className="hover:text-primary transition-colors">
-                  Gallery
-                </Link>
+                {activeRoute === 'home' ? (
+                  <a href="#gallery" className="hover:text-primary transition-colors">
+                    Gallery
+                  </a>
+                ) : (
+                  <Link
+                    href="/#gallery"
+                    prefetch={false}
+                    className="hover:text-primary transition-colors"
+                  >
+                    Gallery
+                  </Link>
+                )}
               </li>
               <li>
                 <Link href="/inquiry" className="hover:text-primary transition-colors">

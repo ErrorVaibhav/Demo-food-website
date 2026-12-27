@@ -20,7 +20,7 @@ export function GalleryLightboxSection() {
   }, [selectedItem]);
 
   return (
-    <section id="gallery" className="py-16 lg:py-28 bg-surface-band border-y hairline-border">
+    <section id="gallery" className="scroll-mt-24 py-16 lg:py-28 bg-surface-band border-y hairline-border">
       <div className="max-w-[1240px] mx-auto px-5 sm:px-8 lg:px-10 flex flex-col gap-10">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
           <div className="flex flex-col gap-2">

@@ -49,7 +49,7 @@ export default function HomePage() {
     process.env.NEXT_PUBLIC_GOOGLE_MAPS_API_KEY || process.env.VITE_GOOGLE_MAPS_API_KEY || '';
 
   return (
-    <div className="min-h-screen flex flex-col">
+    <div id="top" className="min-h-screen flex flex-col">
       <SiteHeader activeRoute="home" />
 
       <main className="flex-1">
@@ -79,7 +79,7 @@ export default function HomePage() {
         </div>
 
         {/* 4. Our Story Split (2 Cols) */}
-        <section id="our-story" className="py-16 lg:py-28 bg-background">
+        <section id="our-story" className="scroll-mt-24 py-16 lg:py-28 bg-background">
           <div className="max-w-[1240px] mx-auto px-5 sm:px-8 lg:px-10 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
             {/* Left Photo + Overlapping Gold Badge */}
             <div className="lg:col-span-6 relative">
@@ -174,7 +174,7 @@ export default function HomePage() {
         </section>
 
         {/* 6. Signature Collections Showcase */}
-        <section id="cakes" className="py-16 lg:py-28 bg-background">
+        <section id="cakes" className="scroll-mt-24 py-16 lg:py-28 bg-background">
           <div className="max-w-[1240px] mx-auto px-5 sm:px-8 lg:px-10 flex flex-col gap-10 lg:gap-12">
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 lg:gap-6">
               <div className="flex flex-col gap-3">
@@ -257,7 +257,7 @@ export default function HomePage() {
         </section>
 
         {/* 7. Visit & Order Split Card */}
-        <section id="location" className="py-16 lg:py-20 bg-surface-band border-y hairline-border">
+        <section id="location" className="scroll-mt-24 py-16 lg:py-20 bg-surface-band border-y hairline-border">
           <div className="max-w-[1240px] mx-auto px-5 sm:px-8 lg:px-10">
             <div className="rounded-[18px] bg-surface-card border hairline-border overflow-hidden grid grid-cols-1 lg:grid-cols-12 items-stretch">
               {/* Left Photo + Frosted Badge */}
@@ -372,7 +372,7 @@ export default function HomePage() {
         <GalleryLightboxSection />
 
         {/* 10. 3 Equal-Height Testimonial Cards */}
-        <section id="reviews" className="py-16 lg:py-28 bg-background">
+        <section id="reviews" className="scroll-mt-24 py-16 lg:py-28 bg-background">
           <div className="max-w-[1240px] mx-auto px-5 sm:px-8 lg:px-10 flex flex-col gap-10 lg:gap-12">
             <div className="flex flex-col gap-2">
               <span className="font-kicker text-[14px] tracking-[2px] font-semibold uppercase text-primary">
