@@ -12,11 +12,22 @@ interface CallStudioModalProps {
 
 export function CallStudioModal({ open, onClose }: CallStudioModalProps) {
   const [copied, setCopied] = useState(false);
+  const [showDemoNotice, setShowDemoNotice] = useState(false);
+
+  const handleClose = () => {
+    setShowDemoNotice(false);
+    setCopied(false);
+    onClose();
+  };
 
   useEffect(() => {
     if (!open) return;
     const onKeyDown = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') onClose();
+      if (e.key === 'Escape') {
+        setShowDemoNotice(false);
+        setCopied(false);
+        onClose();
+      }
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
@@ -44,7 +55,7 @@ export function CallStudioModal({ open, onClose }: CallStudioModalProps) {
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
           transition={{ duration: 0.16 }}
-          onClick={onClose}
+          onClick={handleClose}
           className="fixed inset-0 z-50 flex items-center justify-center bg-black/75 backdrop-blur-sm p-4"
         >
           <motion.div
@@ -69,7 +80,7 @@ export function CallStudioModal({ open, onClose }: CallStudioModalProps) {
               </div>
               <button
                 type="button"
-                onClick={onClose}
+                onClick={handleClose}
                 aria-label="Close modal"
                 className="inline-flex h-9 w-9 items-center justify-center rounded-full border hairline-border bg-surface-band text-body-text hover:text-on-surface hover:border-primary transition-colors cursor-pointer"
               >
@@ -98,31 +109,42 @@ export function CallStudioModal({ open, onClose }: CallStudioModalProps) {
               </div>
             </div>
 
-            <div className="flex flex-col sm:flex-row gap-2.5 pt-1">
-              <a
-                href={STUDIO_INFO.phoneHref}
-                className="flex-1 inline-flex items-center justify-center gap-2 rounded-full bg-primary text-on-primary px-6 py-3 font-button text-[12px] tracking-[1.2px] font-semibold uppercase hover:bg-gold-highlight transition-colors"
-              >
-                <Phone className="h-4 w-4" strokeWidth={1.8} aria-hidden="true" />
-                <span>Dial Studio</span>
-              </a>
-              <button
-                type="button"
-                onClick={handleCopy}
-                className="inline-flex items-center justify-center gap-2 rounded-full border hairline-border bg-surface-band text-on-surface px-6 py-3 font-button text-[12px] tracking-[1.2px] font-semibold uppercase hover:border-primary hover:text-primary transition-colors cursor-pointer"
-              >
-                {copied ? (
-                  <>
-                    <Check className="h-4 w-4 text-whatsapp" strokeWidth={2} aria-hidden="true" />
-                    <span>Copied</span>
-                  </>
-                ) : (
-                  <>
-                    <Copy className="h-4 w-4" strokeWidth={1.6} aria-hidden="true" />
-                    <span>Copy Number</span>
-                  </>
-                )}
-              </button>
+            <div className="flex flex-col gap-2.5 pt-1">
+              <div className="flex flex-col sm:flex-row gap-2.5">
+                <button
+                  type="button"
+                  onClick={() => setShowDemoNotice(true)}
+                  className="flex-1 inline-flex items-center justify-center gap-2 rounded-full bg-primary text-on-primary px-6 py-3 font-button text-[12px] tracking-[1.2px] font-semibold uppercase hover:bg-gold-highlight transition-colors cursor-pointer"
+                >
+                  <Phone className="h-4 w-4" strokeWidth={1.8} aria-hidden="true" />
+                  <span>Dial Studio</span>
+                </button>
+                <button
+                  type="button"
+                  onClick={handleCopy}
+                  className="inline-flex items-center justify-center gap-2 rounded-full border hairline-border bg-surface-band text-on-surface px-6 py-3 font-button text-[12px] tracking-[1.2px] font-semibold uppercase hover:border-primary hover:text-primary transition-colors cursor-pointer"
+                >
+                  {copied ? (
+                    <>
+                      <Check className="h-4 w-4 text-whatsapp" strokeWidth={2} aria-hidden="true" />
+                      <span>Copied</span>
+                    </>
+                  ) : (
+                    <>
+                      <Copy className="h-4 w-4" strokeWidth={1.6} aria-hidden="true" />
+                      <span>Copy Number</span>
+                    </>
+                  )}
+                </button>
+              </div>
+              {showDemoNotice && (
+                <p
+                  role="status"
+                  className="rounded-lg border border-primary/35 bg-primary/10 px-3.5 py-2.5 text-center font-body text-[12px] text-gold-highlight"
+                >
+                  Demo preview — real number will be linked on launch
+                </p>
+              )}
             </div>
           </motion.div>
         </motion.div>

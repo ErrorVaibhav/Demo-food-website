@@ -43,7 +43,7 @@ export function HeroSection() {
               </span>
             </div>
 
-            <span className="font-kicker text-[12px] lg:text-[14px] leading-[18px] tracking-[2px] font-semibold uppercase text-primary">
+            <span className="inline-flex items-center rounded-full border hairline-border bg-background/65 backdrop-blur-sm px-3.5 py-1 lg:border-0 lg:bg-transparent lg:backdrop-blur-none lg:px-0 lg:py-0 font-kicker text-[12px] lg:text-[14px] leading-[18px] tracking-[2px] font-semibold uppercase text-primary [text-shadow:0_1px_8px_rgba(0,0,0,0.65)] lg:[text-shadow:none]">
               — ZERO MILE · NAGPUR
             </span>
 

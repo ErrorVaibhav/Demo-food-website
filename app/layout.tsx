@@ -24,6 +24,9 @@ const plusJakartaSans = Plus_Jakarta_Sans({
   display: 'swap',
 });
 
+const SHARE_IMAGE_URL =
+  'https://errorvaibhav.github.io/Demo-food-website/images/hero_ganache_pour.jpg';
+
 export const metadata: Metadata = {
   title: 'Cake Studio — Custom Artisanal Cakes near Zero Mile, Nagpur',
   description:
@@ -32,13 +35,24 @@ export const metadata: Metadata = {
     title: 'Cake Studio — Custom Artisanal Cakes near Zero Mile, Nagpur',
     description:
       'Bespoke celebration cakes, slow-poured Belgian chocolate truffles, and 100% eggless artisanal bakes crafted fresh daily near Zero Mile, Nagpur.',
+    url: 'https://errorvaibhav.github.io/Demo-food-website/',
+    siteName: 'Cake Studio',
     type: 'website',
+    images: [
+      {
+        url: SHARE_IMAGE_URL,
+        width: 1200,
+        height: 675,
+        alt: 'Slow-motion dark Belgian chocolate ganache pouring over a luxury Cake Studio cake',
+      },
+    ],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Cake Studio — Custom Artisanal Cakes near Zero Mile, Nagpur',
     description:
       'Bespoke celebration cakes, slow-poured Belgian chocolate truffles, and 100% eggless artisanal bakes crafted fresh daily near Zero Mile, Nagpur.',
+    images: [SHARE_IMAGE_URL],
   },
 };
 

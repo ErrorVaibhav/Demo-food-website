@@ -35,7 +35,7 @@ export function SiteHeader({ activeRoute }: SiteHeaderProps) {
 
   return (
     <>
-      <header className="sticky top-0 z-40 w-full bg-background/95 backdrop-blur-md border-b hairline-border">
+      <header className="sticky top-0 z-50 w-full bg-background/95 backdrop-blur-md border-b hairline-border">
         <div className="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-10 h-[72px] lg:h-[84px] flex items-center justify-between gap-4 lg:gap-8">
           {/* Brand Wordmark */}
           {activeRoute === 'home' ? (
@@ -138,12 +138,12 @@ export function SiteHeader({ activeRoute }: SiteHeaderProps) {
               onClick={() => setMobileMenuOpen((prev) => !prev)}
               aria-label={mobileMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
               aria-expanded={mobileMenuOpen}
-              className="inline-flex h-9 w-9 items-center justify-center rounded-full border hairline-border bg-surface-card text-on-surface hover:border-primary transition-colors cursor-pointer"
+              className="inline-flex h-11 w-11 items-center justify-center rounded-full border hairline-border bg-surface-card text-on-surface hover:border-primary transition-colors cursor-pointer"
             >
               {mobileMenuOpen ? (
-                <X className="h-4 w-4" strokeWidth={1.7} aria-hidden="true" />
+                <X className="h-5 w-5" strokeWidth={1.7} aria-hidden="true" />
               ) : (
-                <Menu className="h-4 w-4" strokeWidth={1.7} aria-hidden="true" />
+                <Menu className="h-5 w-5" strokeWidth={1.7} aria-hidden="true" />
               )}
             </button>
           </div>
@@ -162,7 +162,7 @@ export function SiteHeader({ activeRoute }: SiteHeaderProps) {
               exit={{ opacity: 0 }}
               transition={{ duration: 0.16 }}
               onClick={() => setMobileMenuOpen(false)}
-              className="lg:hidden fixed top-[72px] inset-x-0 bottom-0 z-30 bg-black/50 backdrop-blur-[2px] cursor-default"
+              className="lg:hidden fixed left-0 right-0 top-[72px] bottom-0 z-40 bg-black/60 backdrop-blur-[2px] cursor-default"
             />
             <motion.nav
               aria-label="Mobile navigation"
@@ -170,7 +170,7 @@ export function SiteHeader({ activeRoute }: SiteHeaderProps) {
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: -8 }}
               transition={{ duration: 0.18, ease: [0.16, 1, 0.3, 1] }}
-              className="lg:hidden fixed top-[72px] inset-x-0 z-40 max-h-[calc(100svh-72px)] overflow-y-auto border-b border-t hairline-border bg-surface-band/95 backdrop-blur-lg px-5 py-4 shadow-2xl"
+              className="lg:hidden fixed left-0 right-0 top-[72px] z-50 max-h-[calc(100svh-72px)] overflow-y-auto border-b border-t hairline-border bg-surface-band/95 backdrop-blur-lg px-5 py-4 shadow-2xl"
             >
               <div className="flex flex-col gap-1">
                 {NAV_LINKS.map((link) => {
